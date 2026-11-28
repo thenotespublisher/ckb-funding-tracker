@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CKB Funding Tracker</title>
+<meta name="description" content="Every Spark Program and Community Fund DAO topic on talk.nervos.org, in one public ledger.">
+<style>
+:root{
+  --bg:#0d1117;--panel:#161b22;--line:#21262d;--line2:#30363d;
+  --text:#e6edf3;--dim:#8b949e;--faint:#6e7681;
+  --spark:#d29922;--dao:#58a6ff;--live:#3fb950;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+
+header{border-bottom:1px solid var(--line);padding:28px 0 22px}
+.brand{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+h1{font-size:22px;font-weight:700;letter-spacing:-.02em}
+h1 .tick{color:var(--spark)}
+.tagline{color:var(--dim);font-size:13.5px;width:100%;margin-top:4px}
+.src{margin-left:auto;color:var(--faint);font-size:12.5px;font-family:var(--mono)}
+.src a{color:var(--dim);border-bottom:1px dotted var(--line2)}
+.src a:hover{color:var(--text)}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:20px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.stat b{display:block;font-family:var(--mono);font-size:24px;font-weight:600;line-height:1.2}
+.stat span{color:var(--dim);font-size:11.5px;text-transform:uppercase;letter-spacing:.06em}
+.stat.spark b{color:var(--spark)}
+.stat.dao b{color:var(--dao)}
+
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:22px 0 14px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5}
+.controls::after{content:"";position:absolute;left:-20px;right:-20px;top:100%;height:6px;background:var(--bg)}
+input[type=search]{background:var(--panel);border:1px solid var(--line2);border-radius:6px;color:var(--text);padding:7px 12px;font:inherit;font-size:13.5px;width:min(320px,100%);outline:none}
+input[type=search]:focus{border-color:var(--dim)}
+.pill{background:var(--panel);border:1px solid var(--line2);border-radius:999px;color:var(--dim);padding:5px 13px;font-size:12.5px;cursor:pointer;font-family:inherit}
+.pill:hover{color:var(--text)}
+.pill[aria-pressed=true]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.count{color:var(--faint);font-size:12.5px;font-family:var(--mono);margin-left:auto}
+
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+thead th{color:var(--faint);font-size:11px;text-transform:uppercase;letter-spacing:.07em;text-align:left;padding:8px 10px;border-bottom:1px solid var(--line2);position:sticky;top:54px;background:var(--bg);z-index:4}
+tbody td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr:hover{background:var(--panel)}
+td.date{color:var(--faint);font-family:var(--mono);font-size:12px;white-space:nowrap;width:86px}
+td.badges{white-space:nowrap;width:112px}
+.b{display:inline-block;font-family:var(--mono);font-size:10px;padding:2px 7px;border-radius:4px;border:1px solid;line-height:1.5}
+.b.spark{color:var(--spark);border-color:#d2992244;background:#d2992211}
+.b.dao{color:var(--dao);border-color:#58a6ff44;background:#58a6ff11}
+.b.type{color:var(--dim);border-color:var(--line2);margin-left:4px}
+.b.type.funded{color:var(--live);border-color:#3fb95044;background:#3fb95011}
+.b.type.terminated{color:#f85149;border-color:#f8514944;background:#f8514911}
+td.title a{border-bottom:1px solid var(--line2)}
+td.title a:hover{border-color:var(--dim)}
+td.title:has(a) .zh{color:var(--dim)}
+td.posts{color:var(--dim);font-family:var(--mono);text-align:right;width:56px}
+td.posts.hot{color:var(--spark)}
+.reveal{color:var(--faint);font-size:12px;padding:12px 10px;display:block;margin:0 auto;background:none;border:1px dashed var(--line2);border-radius:6px;width:100%;max-width:200px;cursor:pointer;font-family:inherit}
+.reveal:hover{color:var(--dim);border-color:var(--dim)}
+.empty{color:var(--dim);padding:40px 10px;text-align:center}
+
+footer{margin:30px 0 40px;color:var(--faint);font-size:12.5px;border-top:1px solid var(--line);padding-top:18px;line-height:1.8}
+footer a{color:var(--dim);border-bottom:1px dotted var(--line2)}
+code{font-family:var(--mono);font-size:.9em;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--dim)}
+
+@media(max-width:640px){
+  thead th{position:static}
+  td.date,td.posts{display:none}
+  th.h-date,th.h-posts{display:none}
+  .controls{position:static}
+  .controls::after{display:none}
+  .count{margin-left:0;width:100%}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <h1>CKB Funding Tracker<span class="tick">_</span></h1>
+      <span class="src">source: <a href="https://talk.nervos.org" rel="noopener">talk.nervos.org</a> · <span id="stamp"></span></span>
+    </div>
+    <p class="tagline">Every Spark Program and Community Fund DAO topic, pulled from the Discourse API and classified — proposals, funding announcements, completion reports, terminations. One command rebuilds the ledger.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="controls">
+    <input type="search" id="q" placeholder="filter by title…" autocomplete="off" spellcheck="false">
+    <button class="pill" data-track="spark">Spark</button>
+    <button class="pill" data-track="dao">DAO</button>
+    <button class="pill" data-type="proposal">proposals</button>
+    <button class="pill" data-type="funded">funded</button>
+    <button class="pill" data-type="report">reports</button>
+    <button class="pill" data-type="terminated">terminated</button>
+    <span class="count" id="count"></span>
+  </div>
+  <table>
+    <thead><tr>
+      <th class="h-date">date</th><th>track</th><th>topic</th>
+      <th class="h-posts">posts</th>
+    </tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <div class="empty" id="empty" hidden>nothing matches</div>
+  <button class="reveal" id="more">show older ↓</button>
+</main>
+
+<footer>
+  <div class="wrap">
+    Data is fetched with <code>scripts/fetch_topics.py</code> and regenerated in CI — nothing here is hand-maintained.
+    Rebuild the whole ledger locally: <code>python scripts/fetch_topics.py</code>.<br>
+    Track the tracker: <a href="https://github.com/thenotespublisher/ckb-funding-tracker" rel="noopener">source</a> ·
+    classification rules in <a href="https://github.com/thenotespublisher/ckb-funding-tracker/blob/main/scripts/fetch_topics.py" rel="noopener">fetch_topics.py</a>.
+  </div>
+</footer>
+
+<script>
+'use strict';
+const PAGE = 60;
+let topics = [], shown = PAGE;
+const state = { q: '', track: '', type: '' };
+
+const typeLabel = { proposal:'proposal', funded:'funded', report:'report', terminated:'terminated',
+                    program:'program meta', governance:'governance', other:'other' };
+
+async function boot() {
+  const [t, s] = await Promise.all([
+    fetch('data/topics.json').then(r => r.json()),
+    fetch('data/stats.json').then(r => r.json()),
+  ]);
+  topics = t;
+  document.getElementById('stamp').textContent = s.last_topic_date;
+  renderStats(s);
+  render();
+}
+
+function renderStats(s) {
+  const cards = [
+    [s.total + '', 'topics indexed'],
+    [s.spark_proposals + '', 'spark proposals'],
+    [s.spark_funded + '', 'spark funded'],
+    [s.spark_reports + '', 'spark reports'],
+    [s.dao_proposals + '', 'dao proposals'],
+  ];
+  const half = Math.ceil(cards.length / 2);
+  const cls = i => i < half ? 'spark' : 'dao';
+  document.getElementById('stats').innerHTML = cards.map((c, i) =>
+    `<div class="stat ${cls(i)}"><b>${c[0]}</b><span>${c[1]}</span></div>`).join('');
+}
+
+function passes(t) {
+  if (state.track && t.track !== state.track) return false;
+  if (state.type && t.type !== state.type) return false;
+  if (state.q && !t.title.toLowerCase().includes(state.q)) return false;
+  return true;
+}
+
+function row(t) {
+  const hot = t.posts >= 20;
+  return `<tr>
+    <td class="date">${t.date}</td>
+    <td class="badges"><span class="b ${t.track}">${t.track}</span><span class="b type ${t.type}">${typeLabel[t.type]}</span></td>
+    <td class="title"><a href="${t.url}" rel="noopener">${t.title}</a></td>
+    <td class="posts${hot ? ' hot' : ''}">${t.posts}</td>
+  </tr>`;
+}
+
+function render() {
+  const hits = topics.filter(passes);
+  const slice = hits.slice(0, shown);
+  document.getElementById('rows').innerHTML = slice.map(row).join('');
+  document.getElementById('count').textContent = `${hits.length} topics · ${slice.length} shown`;
+  document.getElementById('empty').hidden = hits.length > 0;
+  document.getElementById('more').hidden = slice.length >= hits.length;
+}
+
+document.getElementById('q').addEventListener('input', e => {
+  state.q = e.target.value.trim().toLowerCase();
+  shown = PAGE;
+  render();
+});
+
+document.querySelectorAll('.pill').forEach(p => p.addEventListener('click', () => {
+  const k = p.dataset.track ? 'track' : 'type';
+  const v = p.dataset[k];
+  state[k] = state[k] === v ? '' : v;
+  document.querySelectorAll('.pill').forEach(x => {
+    const xk = x.dataset.track ? 'track' : 'type';
+    x.setAttribute('aria-pressed', state[xk] === x.dataset[xk]);
+  });
+  shown = PAGE;
+  render();
+}));
+
+document.getElementById('more').addEventListener('click', () => {
+  shown += PAGE;
+  render();
+});
+
+boot();
+</script>
+</body>
+</html>
