@@ -135,8 +135,8 @@ async function boot() {
     fetch('data/topics.json').then(r => r.json()),
     fetch('data/stats.json').then(r => r.json()),
   ]);
-  topics = t;
-  document.getElementById('stamp').textContent = s.last_topic_date;
+  topics = t.slice().sort((a, b) => b.id - a.id);
+  document.getElementById('stamp').textContent = 'data through ' + s.last_topic_date;
   renderStats(s);
   render();
 }
@@ -179,6 +179,7 @@ function render() {
   document.getElementById('count').textContent = `${hits.length} topics · ${slice.length} shown`;
   document.getElementById('empty').hidden = hits.length > 0;
   document.getElementById('more').hidden = slice.length >= hits.length;
+  document.getElementById('more').textContent = slice.length >= hits.length ? '' : 'show older ↓';
 }
 
 document.getElementById('q').addEventListener('input', e => {
