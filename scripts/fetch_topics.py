@@ -1,11 +1,17 @@
-"""Rebuild data/topics.json from the live Discourse API. One command, no keys."""
+"""Rebuild data/topics.json from the live Discourse API. One command, no keys.
+
+Enumerates both funding categories through the category topic listing
+(/c/<slug>/<id>/l/latest.json), following more_topics_url until exhausted.
+The listing endpoint is complete and stable; the search endpoint is not
+(it reorders mid-pagination and silently drops topics).
+"""
 import json
 import re
 import time
 import urllib.request
 
 BASE = "https://talk.nervos.org"
-CATS = {65: "dao", 77: "spark"}  # Community Fund DAO, Spark Program
+CATS = {65: ("community-fund-dao", "dao"), 77: ("spark-program", "spark")}
 UA = {"User-Agent": "ckb-funding-tracker/0.1 (+github.com/thenotespublisher/ckb-funding-tracker)"}
 
 SPARK_FUNDED = re.compile(r"项目公示|Announcement for|公示页面")
@@ -44,31 +50,41 @@ def classify(cat, title):
     return "other"
 
 
-def main():
-    topics = {}
-    for cat in CATS:
-        page = 1
-        while True:
-            d = get(f"/search.json?q=category%3A{cat}%20order%3Alatest&page={page}")
-            batch = d.get("topics", [])
-            if not batch:
-                break
-            for t in batch:
-                topics[t["id"]] = t
-            page += 1
-            time.sleep(1.0)
+def collect(cid, slug):
+    """Follow the category listing to exhaustion. Returns full topic dicts."""
+    topics, seen = [], set()
+    url = f"/c/{slug}/{cid}/l/latest.json?per_page=50"
+    while url:
+        d = get(url)
+        tl = d.get("topic_list", {})
+        for t in tl.get("topics", []):
+            if t["id"] not in seen:
+                seen.add(t["id"])
+                topics.append(t)
+        raw = tl.get("more_topics_url")
+        if not raw:
+            break
+        path, _, query = raw.partition("?")
+        if not path.endswith(".json"):
+            path += ".json"
+        url = path + ("?" + query if query else "")
+        time.sleep(1.0)
+    return topics
 
+
+def main():
     rows = []
-    for t in topics.values():
-        rows.append({
-            "id": t["id"],
-            "title": t["title"].strip(),
-            "url": f"{BASE}/t/{t['slug']}/{t['id']}",
-            "date": (t.get("created_at") or "")[:10],
-            "posts": t.get("posts_count", 0),
-            "track": CATS[t["category_id"]],
-            "type": classify(t["category_id"], t["title"]),
-        })
+    for cat, (slug, track) in CATS.items():
+        for t in collect(cat, slug):
+            rows.append({
+                "id": t["id"],
+                "title": t["title"].strip(),
+                "url": f"{BASE}/t/{t['slug']}/{t['id']}",
+                "date": (t.get("created_at") or "")[:10],
+                "posts": t.get("posts_count", 0),
+                "track": track,
+                "type": classify(cat, t["title"]),
+            })
     rows.sort(key=lambda r: r["id"])
 
     spark = [r for r in rows if r["track"] == "spark"]

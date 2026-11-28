@@ -33,7 +33,7 @@
   "date": "2023-01-12",
   "posts": 1,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 6877,
@@ -69,7 +69,7 @@
   "date": "2023-01-18",
   "posts": 25,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 6968,
@@ -87,7 +87,7 @@
   "date": "2023-01-31",
   "posts": 5,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 7001,
@@ -114,7 +114,7 @@
   "date": "2023-02-10",
   "posts": 2,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 7053,
@@ -150,7 +150,7 @@
   "date": "2023-03-25",
   "posts": 8,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 7120,
@@ -177,7 +177,7 @@
   "date": "2023-04-02",
   "posts": 1,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 7136,
@@ -222,7 +222,7 @@
   "date": "2023-05-28",
   "posts": 6,
   "track": "dao",
-  "type": "other"
+  "type": "governance"
  },
  {
   "id": 7241,
@@ -249,7 +249,7 @@
   "date": "2023-06-03",
   "posts": 1,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 7251,
@@ -276,7 +276,7 @@
   "date": "2023-06-16",
   "posts": 1,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 7317,
@@ -303,7 +303,7 @@
   "date": "2023-09-20",
   "posts": 9,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 7392,
@@ -312,7 +312,7 @@
   "date": "2023-09-22",
   "posts": 13,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 7396,
@@ -330,7 +330,7 @@
   "date": "2023-09-26",
   "posts": 2,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 7449,
@@ -348,7 +348,7 @@
   "date": "2023-10-09",
   "posts": 13,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 7524,
@@ -429,7 +429,7 @@
   "date": "2024-01-09",
   "posts": 4,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 7696,
@@ -501,7 +501,7 @@
   "date": "2024-05-11",
   "posts": 3,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 8150,
@@ -528,7 +528,7 @@
   "date": "2024-06-03",
   "posts": 7,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 8188,
@@ -546,7 +546,7 @@
   "date": "2024-06-06",
   "posts": 3,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 8249,
@@ -564,7 +564,7 @@
   "date": "2024-09-26",
   "posts": 23,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 8369,
@@ -609,7 +609,7 @@
   "date": "2025-01-30",
   "posts": 3,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 8734,
@@ -645,7 +645,7 @@
   "date": "2025-04-24",
   "posts": 30,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 8750,
@@ -654,7 +654,7 @@
   "date": "2025-04-26",
   "posts": 1,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 8751,
@@ -744,7 +744,7 @@
   "date": "2025-08-12",
   "posts": 13,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 8910,
@@ -843,7 +843,7 @@
   "date": "2025-11-01",
   "posts": 1,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 9650,
@@ -897,7 +897,7 @@
   "date": "2025-11-25",
   "posts": 4,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 9725,
@@ -942,7 +942,7 @@
   "date": "2025-12-13",
   "posts": 3,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 9749,
@@ -951,7 +951,7 @@
   "date": "2025-12-20",
   "posts": 1,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 9756,
@@ -969,7 +969,7 @@
   "date": "2025-12-28",
   "posts": 35,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 9824,
@@ -1122,7 +1122,7 @@
   "date": "2026-03-15",
   "posts": 5,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 10090,
@@ -1131,7 +1131,7 @@
   "date": "2026-03-15",
   "posts": 1,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 10096,
@@ -1140,7 +1140,7 @@
   "date": "2026-03-16",
   "posts": 37,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 10098,
@@ -1203,7 +1203,7 @@
   "date": "2026-04-13",
   "posts": 12,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 10174,
@@ -1212,7 +1212,7 @@
   "date": "2026-04-13",
   "posts": 7,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 10176,
@@ -1221,7 +1221,7 @@
   "date": "2026-04-14",
   "posts": 10,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 10179,
@@ -1239,7 +1239,7 @@
   "date": "2026-04-18",
   "posts": 40,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 10196,
@@ -1248,7 +1248,7 @@
   "date": "2026-04-21",
   "posts": 12,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 10212,
@@ -1539,6 +1539,15 @@
   "type": "proposal"
  },
  {
+  "id": 10487,
+  "title": "Spark Program | Fiber RGB++ Swap",
+  "url": "https://talk.nervos.org/t/spark-program-fiber-rgb-swap/10487",
+  "date": "2026-07-14",
+  "posts": 32,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
   "id": 10488,
   "title": "Spark Program | CKB Appchain Kit MVP",
   "url": "https://talk.nervos.org/t/spark-program-ckb-appchain-kit-mvp/10488",
@@ -1734,7 +1743,7 @@
   "date": "2026-08-20",
   "posts": 3,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 10653,
@@ -1761,7 +1770,7 @@
   "date": "2026-09-01",
   "posts": 2,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 10678,
@@ -1824,7 +1833,16 @@
   "date": "2026-09-09",
   "posts": 2,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
+ },
+ {
+  "id": 10698,
+  "title": "Spark Program | CKB Revocable Timelock (CRT) — Timelock Encryption You Can Cancel",
+  "url": "https://talk.nervos.org/t/spark-program-ckb-revocable-timelock-crt-timelock-encryption-you-can-cancel/10698",
+  "date": "2026-09-09",
+  "posts": 7,
+  "track": "spark",
+  "type": "proposal"
  },
  {
   "id": 10712,
@@ -1926,6 +1944,15 @@
   "type": "proposal"
  },
  {
+  "id": 10997,
+  "title": "[Spark Program] SeedsSpark Program | Seedsong: On-Chain Generative Music with Spore DOB and light-client-wasmong 种子唱片：基于 Spore DOB 与 light-client-wasm 的链上生成音乐",
+  "url": "https://talk.nervos.org/t/spark-program-seedsspark-program-seedsong-on-chain-generative-music-with-spore-dob-and-light-client-wasmong-spore-dob-light-client-wasm/10997",
+  "date": "2026-10-15",
+  "posts": 11,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
   "id": 10998,
   "title": "Spark Program | RGB++ Resume — Recover Interrupted RGB++ Transfers",
   "url": "https://talk.nervos.org/t/spark-program-rgb-resume-recover-interrupted-rgb-transfers/10998",
@@ -1993,7 +2020,7 @@
   "title": "Spark Program | MeterNet: Pay-per-MB Wi-Fi Hotspots Metered by Fiber Payments",
   "url": "https://talk.nervos.org/t/spark-program-meternet-pay-per-mb-wi-fi-hotspots-metered-by-fiber-payments/11041",
   "date": "2026-10-24",
-  "posts": 12,
+  "posts": 14,
   "track": "spark",
   "type": "proposal"
  },
@@ -2021,6 +2048,15 @@
   "url": "https://talk.nervos.org/t/spark-program-cellflow-durable-ccc-transaction-recovery-poc/11067",
   "date": "2026-10-29",
   "posts": 7,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
+  "id": 11077,
+  "title": "Spark Program Q3 2026：不要用AI攻击自己",
+  "url": "https://talk.nervos.org/t/spark-program-q3-2026-ai/11077",
+  "date": "2026-10-31",
+  "posts": 2,
   "track": "spark",
   "type": "proposal"
  },
@@ -2056,7 +2092,7 @@
   "title": "Spark Program | ckb-adversary: generic attacks on real CKB transactions, before you deploy",
   "url": "https://talk.nervos.org/t/spark-program-ckb-adversary-generic-attacks-on-real-ckb-transactions-before-you-deploy/11142",
   "date": "2026-11-07",
-  "posts": 4,
+  "posts": 5,
   "track": "spark",
   "type": "proposal"
  },
@@ -2079,6 +2115,15 @@
   "type": "proposal"
  },
  {
+  "id": 11152,
+  "title": "Spark Program | MoniMkt: Hardening and Beta for a Native CKB Lending Market",
+  "url": "https://talk.nervos.org/t/spark-program-monimkt-hardening-and-beta-for-a-native-ckb-lending-market/11152",
+  "date": "2026-11-08",
+  "posts": 3,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
   "id": 11154,
   "title": "Spark Program | Forecast Arena - A Pilot for Honest AI Benchmarks on CKB",
   "url": "https://talk.nervos.org/t/spark-program-forecast-arena-a-pilot-for-honest-ai-benchmarks-on-ckb/11154",
@@ -2088,11 +2133,47 @@
   "type": "proposal"
  },
  {
+  "id": 11158,
+  "title": "[Spark Proposal] CKB-Up: 1-Click Headless Automated Setup Script for ARM Devices & VPS",
+  "url": "https://talk.nervos.org/t/spark-proposal-ckb-up-1-click-headless-automated-setup-script-for-arm-devices-vps/11158",
+  "date": "2026-11-09",
+  "posts": 2,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
   "id": 11161,
   "title": "Spark Program | CellGuard × CrowdCell — Real Transaction Policy Integration Pilot",
   "url": "https://talk.nervos.org/t/spark-program-cellguard-x-crowdcell-real-transaction-policy-integration-pilot/11161",
   "date": "2026-11-10",
   "posts": 7,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
+  "id": 11206,
+  "title": "Spark Program | TalkDID — Bind did:ckb to Nervos Talk",
+  "url": "https://talk.nervos.org/t/spark-program-talkdid-bind-did-ckb-to-nervos-talk/11206",
+  "date": "2026-11-12",
+  "posts": 7,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
+  "id": 11211,
+  "title": "Spark Program | TITANHOLD CKB Pay",
+  "url": "https://talk.nervos.org/t/spark-program-titanhold-ckb-pay/11211",
+  "date": "2026-11-14",
+  "posts": 3,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
+  "id": 11213,
+  "title": "Spark Program | secnev — CKB-native risk observatory",
+  "url": "https://talk.nervos.org/t/spark-program-secnev-ckb-native-risk-observatory/11213",
+  "date": "2026-11-14",
+  "posts": 2,
   "track": "spark",
   "type": "proposal"
  },
@@ -2220,7 +2301,7 @@
   "date": "2026-11-19",
   "posts": 22,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 11262,
@@ -2308,9 +2389,9 @@
   "title": "CKB x Kaze Unitour Phase 2 Kicks Off at Machakos University: 180+ Students, 95 New Wallets",
   "url": "https://talk.nervos.org/t/ckb-x-kaze-unitour-phase-2-kicks-off-at-machakos-university-180-students-95-new-wallets/11355",
   "date": "2026-11-23",
-  "posts": 2,
+  "posts": 3,
   "track": "dao",
-  "type": "other"
+  "type": "proposal"
  },
  {
   "id": 11365,
@@ -2346,6 +2427,15 @@
   "date": "2026-11-26",
   "posts": 16,
   "track": "dao",
-  "type": "other"
+  "type": "governance"
+ },
+ {
+  "id": 11381,
+  "title": "Spark Program | CKB 资助追踪器：给 Spark 和社区基金 DAO 建一本公开账 (CKB Funding Tracker)",
+  "url": "https://talk.nervos.org/t/spark-program-ckb-spark-dao-ckb-funding-tracker/11381",
+  "date": "2026-11-28",
+  "posts": 1,
+  "track": "spark",
+  "type": "proposal"
  }
 ]
