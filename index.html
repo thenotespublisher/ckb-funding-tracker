@@ -22,15 +22,17 @@ header{border-bottom:1px solid var(--line);padding:28px 0 22px}
 .brand{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
 h1{font-size:22px;font-weight:700;letter-spacing:-.02em}
 h1 .tick{color:var(--spark)}
-.tagline{color:var(--dim);font-size:13.5px;width:100%;margin-top:4px}
-.src{margin-left:auto;color:var(--faint);font-size:12.5px;font-family:var(--mono)}
+.lang{margin-left:auto;background:var(--panel);border:1px solid var(--line2);border-radius:6px;color:var(--dim);padding:4px 12px;font:12.5px var(--mono);cursor:pointer}
+.lang:hover{color:var(--text);border-color:var(--dim)}
+.tagline{color:var(--dim);font-size:13.5px;width:100%;margin-top:10px}
+.src{color:var(--faint);font-size:12.5px;font-family:var(--mono);margin-top:4px;width:100%}
 .src a{color:var(--dim);border-bottom:1px dotted var(--line2)}
 .src a:hover{color:var(--text)}
 
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:20px}
 .stat{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
 .stat b{display:block;font-family:var(--mono);font-size:24px;font-weight:600;line-height:1.2}
-.stat span{color:var(--dim);font-size:11.5px;text-transform:uppercase;letter-spacing:.06em}
+.stat span{color:var(--dim);font-size:11.5px;letter-spacing:.02em}
 .stat.spark b{color:var(--spark)}
 .stat.dao b{color:var(--dao)}
 
@@ -44,7 +46,7 @@ input[type=search]:focus{border-color:var(--dim)}
 .count{color:var(--faint);font-size:12.5px;font-family:var(--mono);margin-left:auto}
 
 table{width:100%;border-collapse:collapse;font-size:13.5px}
-thead th{color:var(--faint);font-size:11px;text-transform:uppercase;letter-spacing:.07em;text-align:left;padding:8px 10px;border-bottom:1px solid var(--line2);position:sticky;top:54px;background:var(--bg);z-index:4}
+thead th{color:var(--faint);font-size:11px;letter-spacing:.07em;text-align:left;padding:8px 10px;border-bottom:1px solid var(--line2);position:sticky;top:54px;background:var(--bg);z-index:4}
 tbody td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
 tbody tr:hover{background:var(--panel)}
 td.date{color:var(--faint);font-family:var(--mono);font-size:12px;white-space:nowrap;width:86px}
@@ -57,7 +59,6 @@ td.badges{white-space:nowrap;width:112px}
 .b.type.terminated{color:#f85149;border-color:#f8514944;background:#f8514911}
 td.title a{border-bottom:1px solid var(--line2)}
 td.title a:hover{border-color:var(--dim)}
-td.title:has(a) .zh{color:var(--dim)}
 td.posts{color:var(--dim);font-family:var(--mono);text-align:right;width:56px}
 td.posts.hot{color:var(--spark)}
 .reveal{color:var(--faint);font-size:12px;padding:12px 10px;display:block;margin:0 auto;background:none;border:1px dashed var(--line2);border-radius:6px;width:100%;max-width:200px;cursor:pointer;font-family:inherit}
@@ -82,53 +83,128 @@ code{font-family:var(--mono);font-size:.9em;background:var(--panel);border:1px s
 <header>
   <div class="wrap">
     <div class="brand">
-      <h1>CKB Funding Tracker<span class="tick">_</span></h1>
-      <span class="src">source: <a href="https://talk.nervos.org" rel="noopener">talk.nervos.org</a> · <span id="stamp"></span></span>
+      <h1 id="t-title">CKB Funding Tracker<span class="tick">_</span></h1>
+      <button class="lang" id="lang" type="button">中文</button>
     </div>
-    <p class="tagline">Every Spark Program and Community Fund DAO topic, pulled from the Discourse API and classified — proposals, funding announcements, completion reports, terminations. One command rebuilds the ledger.</p>
+    <p class="tagline" id="t-tagline"></p>
     <div class="stats" id="stats"></div>
+    <p class="src"><span id="t-source"></span> <a href="https://talk.nervos.org" rel="noopener">talk.nervos.org</a> · <span id="stamp"></span></p>
   </div>
 </header>
 
 <main class="wrap">
   <div class="controls">
-    <input type="search" id="q" placeholder="filter by title…" autocomplete="off" spellcheck="false">
+    <input type="search" id="q" autocomplete="off" spellcheck="false">
     <button class="pill" data-track="spark">Spark</button>
     <button class="pill" data-track="dao">DAO</button>
-    <button class="pill" data-type="proposal">proposals</button>
-    <button class="pill" data-type="funded">funded</button>
-    <button class="pill" data-type="report">reports</button>
-    <button class="pill" data-type="terminated">terminated</button>
+    <button class="pill" data-type="proposal"></button>
+    <button class="pill" data-type="funded"></button>
+    <button class="pill" data-type="report"></button>
+    <button class="pill" data-type="terminated"></button>
     <span class="count" id="count"></span>
   </div>
   <table>
     <thead><tr>
-      <th class="h-date">date</th><th>track</th><th>topic</th>
-      <th class="h-posts">posts</th>
+      <th class="h-date" id="th-date"></th><th id="th-track"></th><th id="th-topic"></th>
+      <th class="h-posts" id="th-posts"></th>
     </tr></thead>
     <tbody id="rows"></tbody>
   </table>
-  <div class="empty" id="empty" hidden>nothing matches</div>
-  <button class="reveal" id="more">show older ↓</button>
+  <div class="empty" id="empty" hidden></div>
+  <button class="reveal" id="more"></button>
 </main>
 
 <footer>
   <div class="wrap">
-    Data is fetched with <code>scripts/fetch_topics.py</code> and regenerated in CI — nothing here is hand-maintained.
-    Rebuild the whole ledger locally: <code>python scripts/fetch_topics.py</code>.<br>
-    Track the tracker: <a href="https://github.com/thenotespublisher/ckb-funding-tracker" rel="noopener">source</a> ·
-    classification rules in <a href="https://github.com/thenotespublisher/ckb-funding-tracker/blob/main/scripts/fetch_topics.py" rel="noopener">fetch_topics.py</a>.
+    <span id="f-line1"></span> <code>scripts/fetch_topics.py</code> <span id="f-line2"></span>
+    <code>python scripts/fetch_topics.py</code>.<br>
+    <span id="f-track"></span> <a href="https://github.com/thenotespublisher/ckb-funding-tracker" rel="noopener">GitHub</a> ·
+    <span id="f-class"></span> <a href="https://github.com/thenotespublisher/ckb-funding-tracker/blob/main/scripts/fetch_topics.py" rel="noopener">fetch_topics.py</a>.
   </div>
 </footer>
 
 <script>
 'use strict';
 const PAGE = 60;
-let topics = [], shown = PAGE;
+let topics = [], shown = PAGE, stats = null;
 const state = { q: '', track: '', type: '' };
 
-const typeLabel = { proposal:'proposal', funded:'funded', report:'report', terminated:'terminated',
-                    program:'program meta', governance:'governance', other:'other' };
+const I18N = {
+  en: {
+    docTitle: 'CKB Funding Tracker',
+    title: 'CKB Funding Tracker',
+    tagline: 'Every Spark Program and Community Fund DAO topic, pulled from the Discourse API and classified: proposals, funding announcements, completion reports, terminations. One command rebuilds the whole ledger.',
+    source: 'source:',
+    through: 'data through',
+    statCards: [['topics indexed'], ['spark proposals'], ['spark funded'], ['spark reports'], ['dao proposals']],
+    searchPh: 'filter by title\u2026',
+    pills: { proposal: 'proposals', funded: 'funded', report: 'reports', terminated: 'terminated' },
+    th: { date: 'date', track: 'track', topic: 'topic', posts: 'posts' },
+    typeLabel: { proposal: 'proposal', funded: 'funded', report: 'report', terminated: 'terminated', program: 'program', governance: 'governance', other: 'other' },
+    count: (hits, shown) => `${hits} topics \u00b7 ${shown} shown`,
+    more: 'show older \u2193',
+    empty: 'nothing matches',
+    fLine1: 'Data is fetched with',
+    fLine2: 'and regenerated in CI; nothing here is hand-maintained. Rebuild locally:',
+    fTrack: 'Track the tracker:',
+    fClass: 'classification rules in',
+    langBtn: '\u4e2d\u6587',
+    htmlLang: 'en',
+  },
+  zh: {
+    docTitle: 'CKB \u8d44\u52a9\u8ffd\u8e2a\u5668',
+    title: 'CKB \u8d44\u52a9\u8ffd\u8e2a\u5668',
+    tagline: 'Spark Program \u4e0e Community Fund DAO \u677f\u5757\u7684\u5168\u90e8\u8bba\u575b\u8bdd\u9898\uff0c\u4ece Discourse API \u6293\u53d6\u5e76\u81ea\u52a8\u5206\u7c7b\uff1a\u63d0\u6848\u3001\u516c\u793a\u3001\u7ed3\u9879\u62a5\u544a\u3001\u7ec8\u6b62\u3001\u6cbb\u7406\u3002\u4e00\u6761\u547d\u4ee4\u5373\u53ef\u91cd\u5efa\u6574\u672c\u8d26\u3002',
+    source: '\u6570\u636e\u6765\u6e90\uff1a',
+    through: '\u6570\u636e\u622a\u81f3',
+    statCards: [['\u8bdd\u9898\u603b\u91cf'], ['Spark \u63d0\u6848'], ['Spark \u516c\u793a'], ['Spark \u7ed3\u9879\u62a5\u544a'], ['DAO \u63d0\u6848']],
+    searchPh: '\u6309\u6807\u9898\u7b5b\u9009\u2026',
+    pills: { proposal: '\u63d0\u6848', funded: '\u516c\u793a', report: '\u62a5\u544a', terminated: '\u7ec8\u6b62' },
+    th: { date: '\u65e5\u671f', track: '\u8d5b\u9053', topic: '\u8bdd\u9898', posts: '\u5e16\u6570' },
+    typeLabel: { proposal: '\u63d0\u6848', funded: '\u516c\u793a', report: '\u62a5\u544a', terminated: '\u7ec8\u6b62', program: '\u7a0b\u5e8f', governance: '\u6cbb\u7406', other: '\u5176\u4ed6' },
+    count: (hits, shown) => `${hits} \u4e2a\u8bdd\u9898 \u00b7 \u5df2\u663e\u793a ${shown}`,
+    more: '\u52a0\u8f7d\u66f4\u65e9 \u2193',
+    empty: '\u6ca1\u6709\u5339\u914d\u7ed3\u679c',
+    fLine1: '\u6570\u636e\u7531',
+    fLine2: '\u6293\u53d6\u5e76\u5728 CI \u4e2d\u81ea\u52a8\u91cd\u65b0\u751f\u6210\uff0c\u6ca1\u6709\u4efb\u4f55\u4eba\u5de5\u7ef4\u62a4\u3002\u672c\u5730\u91cd\u5efa\uff1a',
+    fTrack: '\u8ffd\u8e2a\u8ffd\u8e2a\u5668\uff1a',
+    fClass: '\u5206\u7c7b\u89c4\u5219\u5728',
+    langBtn: 'EN',
+    htmlLang: 'zh-CN',
+  },
+};
+
+function pickLang() {
+  try {
+    const saved = localStorage.getItem('ft-lang');
+    if (saved === 'en' || saved === 'zh') return saved;
+  } catch (e) {}
+  return (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+}
+let lang = pickLang();
+const T = () => I18N[lang];
+
+function applyLang() {
+  const t = T();
+  document.documentElement.lang = t.htmlLang;
+  document.title = t.docTitle;
+  document.getElementById('t-title').innerHTML = t.title + '<span class="tick">_</span>';
+  document.getElementById('t-tagline').textContent = t.tagline;
+  document.getElementById('t-source').textContent = t.source;
+  document.getElementById('q').placeholder = t.searchPh;
+  document.getElementById('th-date').textContent = t.th.date;
+  document.getElementById('th-track').textContent = t.th.track;
+  document.getElementById('th-topic').textContent = t.th.topic;
+  document.getElementById('th-posts').textContent = t.th.posts;
+  document.getElementById('f-line1').textContent = t.fLine1;
+  document.getElementById('f-line2').textContent = t.fLine2;
+  document.getElementById('f-track').textContent = t.fTrack;
+  document.getElementById('f-class').textContent = t.fClass;
+  document.getElementById('lang').textContent = t.langBtn;
+  document.querySelectorAll('.pill[data-type]').forEach(p => { p.textContent = t.pills[p.dataset.type]; });
+  if (stats) renderStats(stats);
+  render();
+}
 
 async function boot() {
   const [t, s] = await Promise.all([
@@ -136,19 +212,15 @@ async function boot() {
     fetch('data/stats.json').then(r => r.json()),
   ]);
   topics = t.slice().sort((a, b) => b.id - a.id);
-  document.getElementById('stamp').textContent = 'data through ' + s.last_topic_date;
-  renderStats(s);
-  render();
+  stats = s;
+  document.getElementById('stamp').textContent = T().through + ' ' + s.last_topic_date;
+  applyLang();
 }
 
 function renderStats(s) {
-  const cards = [
-    [s.total + '', 'topics indexed'],
-    [s.spark_proposals + '', 'spark proposals'],
-    [s.spark_funded + '', 'spark funded'],
-    [s.spark_reports + '', 'spark reports'],
-    [s.dao_proposals + '', 'dao proposals'],
-  ];
+  const t = T();
+  const keys = ['total', 'spark_proposals', 'spark_funded', 'spark_reports', 'dao_proposals'];
+  const cards = t.statCards.map((c, i) => [s[keys[i]] + '', c[0]]);
   const half = Math.ceil(cards.length / 2);
   const cls = i => i < half ? 'spark' : 'dao';
   document.getElementById('stats').innerHTML = cards.map((c, i) =>
@@ -164,9 +236,10 @@ function passes(t) {
 
 function row(t) {
   const hot = t.posts >= 20;
+  const tl = T().typeLabel;
   return `<tr>
     <td class="date">${t.date}</td>
-    <td class="badges"><span class="b ${t.track}">${t.track}</span><span class="b type ${t.type}">${typeLabel[t.type]}</span></td>
+    <td class="badges"><span class="b ${t.track}">${t.track}</span><span class="b type ${t.type}">${tl[t.type]}</span></td>
     <td class="title"><a href="${t.url}" rel="noopener">${t.title}</a></td>
     <td class="posts${hot ? ' hot' : ''}">${t.posts}</td>
   </tr>`;
@@ -175,11 +248,13 @@ function row(t) {
 function render() {
   const hits = topics.filter(passes);
   const slice = hits.slice(0, shown);
+  const t = T();
   document.getElementById('rows').innerHTML = slice.map(row).join('');
-  document.getElementById('count').textContent = `${hits.length} topics · ${slice.length} shown`;
+  document.getElementById('count').textContent = t.count(hits.length, slice.length);
   document.getElementById('empty').hidden = hits.length > 0;
+  document.getElementById('empty').textContent = t.empty;
   document.getElementById('more').hidden = slice.length >= hits.length;
-  document.getElementById('more').textContent = slice.length >= hits.length ? '' : 'show older ↓';
+  document.getElementById('more').textContent = t.more;
 }
 
 document.getElementById('q').addEventListener('input', e => {
@@ -203,6 +278,13 @@ document.querySelectorAll('.pill').forEach(p => p.addEventListener('click', () =
 document.getElementById('more').addEventListener('click', () => {
   shown += PAGE;
   render();
+});
+
+document.getElementById('lang').addEventListener('click', () => {
+  lang = lang === 'en' ? 'zh' : 'en';
+  try { localStorage.setItem('ft-lang', lang); } catch (e) {}
+  document.getElementById('stamp').textContent = T().through + ' ' + stats.last_topic_date;
+  applyLang();
 });
 
 boot();
