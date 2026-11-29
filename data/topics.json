@@ -1075,7 +1075,7 @@
   "title": "[DIS] Decentralized privacy order-book appchain based on CKB L1 - 2026.phase-1",
   "url": "https://talk.nervos.org/t/dis-decentralized-privacy-order-book-appchain-based-on-ckb-l1-2026-phase-1/10015",
   "date": "2026-02-28",
-  "posts": 54,
+  "posts": 55,
   "track": "dao",
   "type": "proposal"
  },
@@ -1345,7 +1345,7 @@
   "title": "[DIS] Rypto — CKB Content & Advocacy Campaign",
   "url": "https://talk.nervos.org/t/dis-rypto-ckb-content-advocacy-campaign/10364",
   "date": "2026-06-10",
-  "posts": 10,
+  "posts": 11,
   "track": "dao",
   "type": "proposal"
  },
@@ -1732,7 +1732,7 @@
   "title": "Tranfr — Programmable Recovery for CKB",
   "url": "https://talk.nervos.org/t/tranfr-programmable-recovery-for-ckb/10644",
   "date": "2026-08-18",
-  "posts": 43,
+  "posts": 42,
   "track": "spark",
   "type": "proposal"
  },
@@ -1930,7 +1930,7 @@
   "title": "[DIS] CrowdCell: From Testnet Demo to a Crowdfunding Product on CKB | CrowdCell：把 CKB 测试网上的免信任众筹做成产品",
   "url": "https://talk.nervos.org/t/dis-crowdcell-from-testnet-demo-to-a-crowdfunding-product-on-ckb-crowdcell-ckb/10937",
   "date": "2026-10-12",
-  "posts": 17,
+  "posts": 18,
   "track": "dao",
   "type": "proposal"
  },
@@ -2182,7 +2182,7 @@
   "title": "Spark Program | ServiceSeal: Prepaid Utility Passes on CKB",
   "url": "https://talk.nervos.org/t/spark-program-serviceseal-prepaid-utility-passes-on-ckb/11215",
   "date": "2026-11-14",
-  "posts": 4,
+  "posts": 6,
   "track": "spark",
   "type": "proposal"
  },
@@ -2272,7 +2272,7 @@
   "title": "Spark Program | Will On-Chain: Tamper-Evident, Private Digital Wills on CKB",
   "url": "https://talk.nervos.org/t/spark-program-will-on-chain-tamper-evident-private-digital-wills-on-ckb/11257",
   "date": "2026-11-18",
-  "posts": 2,
+  "posts": 3,
   "track": "spark",
   "type": "proposal"
  },
@@ -2290,7 +2290,7 @@
   "title": "Spark Program | CKB ClearSign: verify before you sign",
   "url": "https://talk.nervos.org/t/spark-program-ckb-clearsign-verify-before-you-sign/11259",
   "date": "2026-11-18",
-  "posts": 2,
+  "posts": 3,
   "track": "spark",
   "type": "proposal"
  },
@@ -2362,7 +2362,7 @@
   "title": "Spark Program | FiberVPN: Pay-Per-Hour WireGuard Tunnels over Fiber",
   "url": "https://talk.nervos.org/t/spark-program-fibervpn-pay-per-hour-wireguard-tunnels-over-fiber/11300",
   "date": "2026-11-22",
-  "posts": 2,
+  "posts": 3,
   "track": "spark",
   "type": "proposal"
  },
@@ -2371,7 +2371,7 @@
   "title": "Spark Program 申请 | CellCat（暖暖猫舍）：能熔回 CKB 的链上基因猫",
   "url": "https://talk.nervos.org/t/spark-program-cellcat-ckb/11308",
   "date": "2026-11-23",
-  "posts": 5,
+  "posts": 7,
   "track": "spark",
   "type": "proposal"
  },
@@ -2389,7 +2389,7 @@
   "title": "CKB x Kaze Unitour Phase 2 Kicks Off at Machakos University: 180+ Students, 95 New Wallets",
   "url": "https://talk.nervos.org/t/ckb-x-kaze-unitour-phase-2-kicks-off-at-machakos-university-180-students-95-new-wallets/11355",
   "date": "2026-11-23",
-  "posts": 3,
+  "posts": 4,
   "track": "dao",
   "type": "proposal"
  },
