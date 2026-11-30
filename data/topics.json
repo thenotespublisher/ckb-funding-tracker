@@ -1912,7 +1912,7 @@
   "title": "Spark Program Proposal: Corven cloud-native IDE",
   "url": "https://talk.nervos.org/t/spark-program-proposal-corven-cloud-native-ide/10807",
   "date": "2026-10-06",
-  "posts": 24,
+  "posts": 26,
   "track": "spark",
   "type": "proposal"
  },
@@ -1930,7 +1930,7 @@
   "title": "[DIS] CrowdCell: From Testnet Demo to a Crowdfunding Product on CKB | CrowdCell：把 CKB 测试网上的免信任众筹做成产品",
   "url": "https://talk.nervos.org/t/dis-crowdcell-from-testnet-demo-to-a-crowdfunding-product-on-ckb-crowdcell-ckb/10937",
   "date": "2026-10-12",
-  "posts": 18,
+  "posts": 19,
   "track": "dao",
   "type": "proposal"
  },
@@ -2182,7 +2182,7 @@
   "title": "Spark Program | ServiceSeal: Prepaid Utility Passes on CKB",
   "url": "https://talk.nervos.org/t/spark-program-serviceseal-prepaid-utility-passes-on-ckb/11215",
   "date": "2026-11-14",
-  "posts": 6,
+  "posts": 5,
   "track": "spark",
   "type": "proposal"
  },
@@ -2191,7 +2191,7 @@
   "title": "Spark Program | ShareCut: referral payouts for small shops over Fiber (testnet)",
   "url": "https://talk.nervos.org/t/spark-program-sharecut-referral-payouts-for-small-shops-over-fiber-testnet/11218",
   "date": "2026-11-15",
-  "posts": 7,
+  "posts": 8,
   "track": "spark",
   "type": "proposal"
  },
@@ -2371,7 +2371,7 @@
   "title": "Spark Program 申请 | CellCat（暖暖猫舍）：能熔回 CKB 的链上基因猫",
   "url": "https://talk.nervos.org/t/spark-program-cellcat-ckb/11308",
   "date": "2026-11-23",
-  "posts": 7,
+  "posts": 8,
   "track": "spark",
   "type": "proposal"
  },
@@ -2434,6 +2434,15 @@
   "title": "Spark Program | CKB 资助追踪器：给 Spark 和社区基金 DAO 建一本公开账 (CKB Funding Tracker)",
   "url": "https://talk.nervos.org/t/spark-program-ckb-spark-dao-ckb-funding-tracker/11381",
   "date": "2026-11-28",
+  "posts": 2,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
+  "id": 11396,
+  "title": "Spark Program | FiberContinuity — Browser-Based Fiber Node Backup and Recovery",
+  "url": "https://talk.nervos.org/t/spark-program-fibercontinuity-browser-based-fiber-node-backup-and-recovery/11396",
+  "date": "2026-11-30",
   "posts": 1,
   "track": "spark",
   "type": "proposal"
