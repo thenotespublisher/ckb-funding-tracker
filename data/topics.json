@@ -33,7 +33,7 @@
   "date": "2023-01-12",
   "posts": 1,
   "track": "dao",
-  "type": "proposal"
+  "type": "program"
  },
  {
   "id": 6877,
@@ -69,7 +69,7 @@
   "date": "2023-01-18",
   "posts": 25,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 6968,
@@ -87,7 +87,7 @@
   "date": "2023-01-31",
   "posts": 5,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 7001,
@@ -114,7 +114,7 @@
   "date": "2023-02-10",
   "posts": 2,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 7053,
@@ -150,7 +150,7 @@
   "date": "2023-03-25",
   "posts": 8,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 7120,
@@ -177,7 +177,7 @@
   "date": "2023-04-02",
   "posts": 1,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 7136,
@@ -240,7 +240,7 @@
   "date": "2023-06-02",
   "posts": 7,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 7248,
@@ -249,7 +249,7 @@
   "date": "2023-06-03",
   "posts": 1,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 7251,
@@ -276,7 +276,7 @@
   "date": "2023-06-16",
   "posts": 1,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 7317,
@@ -303,7 +303,7 @@
   "date": "2023-09-20",
   "posts": 9,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 7392,
@@ -312,7 +312,7 @@
   "date": "2023-09-22",
   "posts": 13,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 7396,
@@ -330,7 +330,7 @@
   "date": "2023-09-26",
   "posts": 2,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 7449,
@@ -348,7 +348,7 @@
   "date": "2023-10-09",
   "posts": 13,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 7524,
@@ -429,7 +429,7 @@
   "date": "2024-01-09",
   "posts": 4,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 7696,
@@ -438,7 +438,7 @@
   "date": "2024-02-05",
   "posts": 3,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 7727,
@@ -456,7 +456,7 @@
   "date": "2024-02-14",
   "posts": 2,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 7793,
@@ -474,7 +474,7 @@
   "date": "2024-03-01",
   "posts": 7,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 7943,
@@ -492,7 +492,7 @@
   "date": "2024-03-19",
   "posts": 13,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 8110,
@@ -501,7 +501,7 @@
   "date": "2024-05-11",
   "posts": 3,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 8150,
@@ -528,7 +528,7 @@
   "date": "2024-06-03",
   "posts": 7,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 8188,
@@ -555,7 +555,7 @@
   "date": "2024-06-18",
   "posts": 15,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 8358,
@@ -564,7 +564,7 @@
   "date": "2024-09-26",
   "posts": 23,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 8369,
@@ -609,7 +609,7 @@
   "date": "2025-01-30",
   "posts": 3,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 8734,
@@ -627,7 +627,7 @@
   "date": "2025-04-21",
   "posts": 48,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 8746,
@@ -636,7 +636,7 @@
   "date": "2025-04-26",
   "posts": 1,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 8747,
@@ -645,7 +645,7 @@
   "date": "2025-04-24",
   "posts": 30,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 8750,
@@ -654,7 +654,7 @@
   "date": "2025-04-26",
   "posts": 1,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 8751,
@@ -897,7 +897,7 @@
   "date": "2025-11-25",
   "posts": 4,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 9725,
@@ -942,7 +942,7 @@
   "date": "2025-12-13",
   "posts": 3,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 9749,
@@ -951,7 +951,7 @@
   "date": "2025-12-20",
   "posts": 1,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 9756,
@@ -969,7 +969,7 @@
   "date": "2025-12-28",
   "posts": 35,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 9824,
@@ -1023,7 +1023,7 @@
   "date": "2026-01-21",
   "posts": 51,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 9863,
@@ -1122,7 +1122,7 @@
   "date": "2026-03-15",
   "posts": 5,
   "track": "dao",
-  "type": "proposal"
+  "type": "governance"
  },
  {
   "id": 10090,
@@ -1131,7 +1131,7 @@
   "date": "2026-03-15",
   "posts": 1,
   "track": "dao",
-  "type": "proposal"
+  "type": "program"
  },
  {
   "id": 10096,
@@ -1140,7 +1140,7 @@
   "date": "2026-03-16",
   "posts": 37,
   "track": "dao",
-  "type": "proposal"
+  "type": "program"
  },
  {
   "id": 10098,
@@ -1203,7 +1203,7 @@
   "date": "2026-04-13",
   "posts": 12,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 10174,
@@ -1212,7 +1212,7 @@
   "date": "2026-04-13",
   "posts": 7,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 10176,
@@ -1221,7 +1221,7 @@
   "date": "2026-04-14",
   "posts": 10,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 10179,
@@ -1239,7 +1239,7 @@
   "date": "2026-04-18",
   "posts": 40,
   "track": "dao",
-  "type": "proposal"
+  "type": "program"
  },
  {
   "id": 10196,
@@ -1248,7 +1248,7 @@
   "date": "2026-04-21",
   "posts": 12,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 10212,
@@ -1732,7 +1732,7 @@
   "title": "Tranfr — Programmable Recovery for CKB",
   "url": "https://talk.nervos.org/t/tranfr-programmable-recovery-for-ckb/10644",
   "date": "2026-08-18",
-  "posts": 42,
+  "posts": 43,
   "track": "spark",
   "type": "proposal"
  },
@@ -1833,7 +1833,7 @@
   "date": "2026-09-09",
   "posts": 2,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 10698,
@@ -1912,7 +1912,7 @@
   "title": "Spark Program Proposal: Corven cloud-native IDE",
   "url": "https://talk.nervos.org/t/spark-program-proposal-corven-cloud-native-ide/10807",
   "date": "2026-10-06",
-  "posts": 26,
+  "posts": 27,
   "track": "spark",
   "type": "proposal"
  },
@@ -1930,7 +1930,7 @@
   "title": "[DIS] CrowdCell: From Testnet Demo to a Crowdfunding Product on CKB | CrowdCell：把 CKB 测试网上的免信任众筹做成产品",
   "url": "https://talk.nervos.org/t/dis-crowdcell-from-testnet-demo-to-a-crowdfunding-product-on-ckb-crowdcell-ckb/10937",
   "date": "2026-10-12",
-  "posts": 19,
+  "posts": 20,
   "track": "dao",
   "type": "proposal"
  },
@@ -2380,7 +2380,7 @@
   "title": "Spark Program | ckb-whitehat",
   "url": "https://talk.nervos.org/t/spark-program-ckb-whitehat/11346",
   "date": "2026-11-23",
-  "posts": 2,
+  "posts": 3,
   "track": "spark",
   "type": "proposal"
  },
@@ -2391,7 +2391,7 @@
   "date": "2026-11-23",
   "posts": 4,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 11365,
@@ -2400,7 +2400,7 @@
   "date": "2026-11-24",
   "posts": 1,
   "track": "dao",
-  "type": "proposal"
+  "type": "discussion"
  },
  {
   "id": 11369,

@@ -101,6 +101,7 @@ code{font-family:var(--mono);font-size:.9em;background:var(--panel);border:1px s
     <button class="pill" data-type="funded"></button>
     <button class="pill" data-type="report"></button>
     <button class="pill" data-type="terminated"></button>
+    <button class="pill" data-type="discussion"></button>
     <span class="count" id="count"></span>
   </div>
   <table>
@@ -138,9 +139,9 @@ const I18N = {
     through: 'data through',
     statCards: [['topics indexed'], ['spark proposals'], ['spark funded'], ['spark reports'], ['dao proposals']],
     searchPh: 'filter by title\u2026',
-    pills: { proposal: 'proposals', funded: 'funded', report: 'reports', terminated: 'terminated' },
+    pills: { proposal: 'proposals', funded: 'funded', report: 'reports', terminated: 'terminated', discussion: 'discussions' },
     th: { date: 'date', track: 'track', topic: 'topic', posts: 'posts' },
-    typeLabel: { proposal: 'proposal', funded: 'funded', report: 'report', terminated: 'terminated', program: 'program', governance: 'governance', other: 'other' },
+    typeLabel: { proposal: 'proposal', funded: 'funded', report: 'report', terminated: 'terminated', program: 'program', governance: 'governance', discussion: 'discussion', other: 'other' },
     count: (hits, shown) => `${hits} topics \u00b7 ${shown} shown`,
     more: 'show older \u2193',
     empty: 'nothing matches',
@@ -159,9 +160,9 @@ const I18N = {
     through: '\u6570\u636e\u622a\u81f3',
     statCards: [['\u8bdd\u9898\u603b\u91cf'], ['Spark \u63d0\u6848'], ['Spark \u516c\u793a'], ['Spark \u7ed3\u9879\u62a5\u544a'], ['DAO \u63d0\u6848']],
     searchPh: '\u6309\u6807\u9898\u7b5b\u9009\u2026',
-    pills: { proposal: '\u63d0\u6848', funded: '\u516c\u793a', report: '\u62a5\u544a', terminated: '\u7ec8\u6b62' },
+    pills: { proposal: '\u63d0\u6848', funded: '\u516c\u793a', report: '\u62a5\u544a', terminated: '\u7ec8\u6b62', discussion: '\u8ba8\u8bba' },
     th: { date: '\u65e5\u671f', track: '\u8d5b\u9053', topic: '\u8bdd\u9898', posts: '\u5e16\u6570' },
-    typeLabel: { proposal: '\u63d0\u6848', funded: '\u516c\u793a', report: '\u62a5\u544a', terminated: '\u7ec8\u6b62', program: '\u7a0b\u5e8f', governance: '\u6cbb\u7406', other: '\u5176\u4ed6' },
+    typeLabel: { proposal: '\u63d0\u6848', funded: '\u516c\u793a', report: '\u62a5\u544a', terminated: '\u7ec8\u6b62', program: '\u7a0b\u5e8f', governance: '\u6cbb\u7406', discussion: '\u8ba8\u8bba', other: '\u5176\u4ed6' },
     count: (hits, shown) => `${hits} \u4e2a\u8bdd\u9898 \u00b7 \u5df2\u663e\u793a ${shown}`,
     more: '\u52a0\u8f7d\u66f4\u65e9 \u2193',
     empty: '\u6ca1\u6709\u5339\u914d\u7ed3\u679c',
