@@ -120,7 +120,8 @@ code{font-family:var(--mono);font-size:.9em;background:var(--panel);border:1px s
     <span id="f-line1"></span> <code>scripts/fetch_topics.py</code> <span id="f-line2"></span>
     <code>python scripts/fetch_topics.py</code>.<br>
     <span id="f-track"></span> <a href="https://github.com/thenotespublisher/ckb-funding-tracker" rel="noopener">GitHub</a> ·
-    <span id="f-class"></span> <a href="https://github.com/thenotespublisher/ckb-funding-tracker/blob/main/scripts/fetch_topics.py" rel="noopener">fetch_topics.py</a>.
+    <span id="f-class"></span> <a href="https://github.com/thenotespublisher/ckb-funding-tracker/blob/main/scripts/fetch_topics.py" rel="noopener">fetch_topics.py</a>.<br>
+    <span id="f-dao"></span> <a href="https://ckbcommunityfunddao.xyz/" rel="noopener">CKB Community Fund DAO Dashboard</a>.
   </div>
 </footer>
 
@@ -149,6 +150,7 @@ const I18N = {
     fLine2: 'and regenerated in CI; nothing here is hand-maintained. Rebuild locally:',
     fTrack: 'Track the tracker:',
     fClass: 'classification rules in',
+    fDao: 'DAO proposals, voting and digests:',
     langBtn: '\u4e2d\u6587',
     htmlLang: 'en',
   },
@@ -170,6 +172,7 @@ const I18N = {
     fLine2: '\u6293\u53d6\u5e76\u5728 CI \u4e2d\u81ea\u52a8\u91cd\u65b0\u751f\u6210\uff0c\u6ca1\u6709\u4efb\u4f55\u4eba\u5de5\u7ef4\u62a4\u3002\u672c\u5730\u91cd\u5efa\uff1a',
     fTrack: '\u8ffd\u8e2a\u8ffd\u8e2a\u5668\uff1a',
     fClass: '\u5206\u7c7b\u89c4\u5219\u5728',
+    fDao: 'DAO \u63d0\u6848\u4e0e\u6295\u7968\u52a8\u6001\uff1a',
     langBtn: 'EN',
     htmlLang: 'zh-CN',
   },
@@ -201,6 +204,7 @@ function applyLang() {
   document.getElementById('f-line2').textContent = t.fLine2;
   document.getElementById('f-track').textContent = t.fTrack;
   document.getElementById('f-class').textContent = t.fClass;
+  document.getElementById('f-dao').textContent = t.fDao;
   document.getElementById('lang').textContent = t.langBtn;
   document.querySelectorAll('.pill[data-type]').forEach(p => { p.textContent = t.pills[p.dataset.type]; });
   if (stats) renderStats(stats);
