@@ -2434,7 +2434,7 @@
   "title": "Spark Program | CKB 资助追踪器：给 Spark 和社区基金 DAO 建一本公开账 (CKB Funding Tracker)",
   "url": "https://talk.nervos.org/t/spark-program-ckb-spark-dao-ckb-funding-tracker/11381",
   "date": "2026-11-28",
-  "posts": 2,
+  "posts": 3,
   "track": "spark",
   "type": "proposal"
  },
@@ -2443,6 +2443,15 @@
   "title": "Spark Program | FiberContinuity — Browser-Based Fiber Node Backup and Recovery",
   "url": "https://talk.nervos.org/t/spark-program-fibercontinuity-browser-based-fiber-node-backup-and-recovery/11396",
   "date": "2026-11-30",
+  "posts": 1,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
+  "id": 11403,
+  "title": "Title: Spark Program | PagePay: pay only for the pages that actually print, settled per page over Fiber",
+  "url": "https://talk.nervos.org/t/title-spark-program-pagepay-pay-only-for-the-pages-that-actually-print-settled-per-page-over-fiber/11403",
+  "date": "2026-12-02",
   "posts": 1,
   "track": "spark",
   "type": "proposal"
