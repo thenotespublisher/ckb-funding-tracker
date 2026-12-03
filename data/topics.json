@@ -1912,7 +1912,7 @@
   "title": "Spark Program Proposal: Corven cloud-native IDE",
   "url": "https://talk.nervos.org/t/spark-program-proposal-corven-cloud-native-ide/10807",
   "date": "2026-10-06",
-  "posts": 27,
+  "posts": 28,
   "track": "spark",
   "type": "proposal"
  },
@@ -1930,7 +1930,7 @@
   "title": "[DIS] CrowdCell: From Testnet Demo to a Crowdfunding Product on CKB | CrowdCell：把 CKB 测试网上的免信任众筹做成产品",
   "url": "https://talk.nervos.org/t/dis-crowdcell-from-testnet-demo-to-a-crowdfunding-product-on-ckb-crowdcell-ckb/10937",
   "date": "2026-10-12",
-  "posts": 20,
+  "posts": 22,
   "track": "dao",
   "type": "proposal"
  },
@@ -2011,7 +2011,7 @@
   "title": "[DIS] CKB IDL: Interface Description Language and Discoverability for CKB Scripts",
   "url": "https://talk.nervos.org/t/dis-ckb-idl-interface-description-language-and-discoverability-for-ckb-scripts/11031",
   "date": "2026-10-23",
-  "posts": 13,
+  "posts": 14,
   "track": "dao",
   "type": "proposal"
  },
@@ -2074,7 +2074,7 @@
   "title": "[DIS] Cellula on Fiber: a wallet, a checkout and an AI agent on a public mainnet LSP",
   "url": "https://talk.nervos.org/t/dis-cellula-on-fiber-a-wallet-a-checkout-and-an-ai-agent-on-a-public-mainnet-lsp/11089",
   "date": "2026-11-02",
-  "posts": 25,
+  "posts": 28,
   "track": "dao",
   "type": "proposal"
  },
@@ -2281,7 +2281,7 @@
   "title": "[DIS] KeyMe — CKB's PSBT: Open Air-Gapped Signing and the First DIY Hardware",
   "url": "https://talk.nervos.org/t/dis-keyme-ckbs-psbt-open-air-gapped-signing-and-the-first-diy-hardware/11258",
   "date": "2026-11-18",
-  "posts": 11,
+  "posts": 12,
   "track": "dao",
   "type": "proposal"
  },
@@ -2308,7 +2308,7 @@
   "title": "[DIS] CKB Productathon: Ship on CKB (Kisumu, Kenya)",
   "url": "https://talk.nervos.org/t/dis-ckb-productathon-ship-on-ckb-kisumu-kenya/11262",
   "date": "2026-11-19",
-  "posts": 7,
+  "posts": 9,
   "track": "dao",
   "type": "proposal"
  },
@@ -2451,6 +2451,24 @@
   "id": 11403,
   "title": "Title: Spark Program | PagePay: pay only for the pages that actually print, settled per page over Fiber",
   "url": "https://talk.nervos.org/t/title-spark-program-pagepay-pay-only-for-the-pages-that-actually-print-settled-per-page-over-fiber/11403",
+  "date": "2026-12-02",
+  "posts": 1,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
+  "id": 11410,
+  "title": "Spark Program | CellSweep",
+  "url": "https://talk.nervos.org/t/spark-program-cellsweep/11410",
+  "date": "2026-12-02",
+  "posts": 1,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
+  "id": 11411,
+  "title": "Spark Program | CKB Lending Validation Kit: A Reusable Test Harness for Cell-Based Lending Markets",
+  "url": "https://talk.nervos.org/t/spark-program-ckb-lending-validation-kit-a-reusable-test-harness-for-cell-based-lending-markets/11411",
   "date": "2026-12-02",
   "posts": 1,
   "track": "spark",
