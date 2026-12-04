@@ -1732,7 +1732,7 @@
   "title": "Tranfr — Programmable Recovery for CKB",
   "url": "https://talk.nervos.org/t/tranfr-programmable-recovery-for-ckb/10644",
   "date": "2026-08-18",
-  "posts": 43,
+  "posts": 45,
   "track": "spark",
   "type": "proposal"
  },
@@ -1750,7 +1750,7 @@
   "title": "Spark Program | NNCBN - Nervos Network Community Boot Nodes",
   "url": "https://talk.nervos.org/t/spark-program-nncbn-nervos-network-community-boot-nodes/10653",
   "date": "2026-08-23",
-  "posts": 28,
+  "posts": 29,
   "track": "spark",
   "type": "proposal"
  },
@@ -1912,7 +1912,7 @@
   "title": "Spark Program Proposal: Corven cloud-native IDE",
   "url": "https://talk.nervos.org/t/spark-program-proposal-corven-cloud-native-ide/10807",
   "date": "2026-10-06",
-  "posts": 28,
+  "posts": 34,
   "track": "spark",
   "type": "proposal"
  },
@@ -1948,7 +1948,7 @@
   "title": "[Spark Program] SeedsSpark Program | Seedsong: On-Chain Generative Music with Spore DOB and light-client-wasmong 种子唱片：基于 Spore DOB 与 light-client-wasm 的链上生成音乐",
   "url": "https://talk.nervos.org/t/spark-program-seedsspark-program-seedsong-on-chain-generative-music-with-spore-dob-and-light-client-wasmong-spore-dob-light-client-wasm/10997",
   "date": "2026-10-15",
-  "posts": 11,
+  "posts": 13,
   "track": "spark",
   "type": "proposal"
  },
@@ -2020,7 +2020,7 @@
   "title": "Spark Program | MeterNet: Pay-per-MB Wi-Fi Hotspots Metered by Fiber Payments",
   "url": "https://talk.nervos.org/t/spark-program-meternet-pay-per-mb-wi-fi-hotspots-metered-by-fiber-payments/11041",
   "date": "2026-10-24",
-  "posts": 14,
+  "posts": 16,
   "track": "spark",
   "type": "proposal"
  },
@@ -2191,7 +2191,7 @@
   "title": "Spark Program | ShareCut: referral payouts for small shops over Fiber (testnet)",
   "url": "https://talk.nervos.org/t/spark-program-sharecut-referral-payouts-for-small-shops-over-fiber-testnet/11218",
   "date": "2026-11-15",
-  "posts": 8,
+  "posts": 9,
   "track": "spark",
   "type": "proposal"
  },
@@ -2263,7 +2263,7 @@
   "title": "Spark Program | CKAutomata: Protocol Hardening, User Onboarding and Testnet Beta",
   "url": "https://talk.nervos.org/t/spark-program-ckautomata-protocol-hardening-user-onboarding-and-testnet-beta/11255",
   "date": "2026-11-18",
-  "posts": 2,
+  "posts": 3,
   "track": "spark",
   "type": "proposal"
  },
@@ -2362,7 +2362,7 @@
   "title": "Spark Program | FiberVPN: Pay-Per-Hour WireGuard Tunnels over Fiber",
   "url": "https://talk.nervos.org/t/spark-program-fibervpn-pay-per-hour-wireguard-tunnels-over-fiber/11300",
   "date": "2026-11-22",
-  "posts": 3,
+  "posts": 4,
   "track": "spark",
   "type": "proposal"
  },
@@ -2371,7 +2371,7 @@
   "title": "Spark Program 申请 | CellCat（暖暖猫舍）：能熔回 CKB 的链上基因猫",
   "url": "https://talk.nervos.org/t/spark-program-cellcat-ckb/11308",
   "date": "2026-11-23",
-  "posts": 8,
+  "posts": 12,
   "track": "spark",
   "type": "proposal"
  },
@@ -2407,7 +2407,7 @@
   "title": "Spark Program | Sigsheet: a unified standard for signing CKB multisig transactions",
   "url": "https://talk.nervos.org/t/spark-program-sigsheet-a-unified-standard-for-signing-ckb-multisig-transactions/11369",
   "date": "2026-11-25",
-  "posts": 1,
+  "posts": 2,
   "track": "spark",
   "type": "proposal"
  },
@@ -2434,7 +2434,7 @@
   "title": "Spark Program | CKB 资助追踪器：给 Spark 和社区基金 DAO 建一本公开账 (CKB Funding Tracker)",
   "url": "https://talk.nervos.org/t/spark-program-ckb-spark-dao-ckb-funding-tracker/11381",
   "date": "2026-11-28",
-  "posts": 3,
+  "posts": 4,
   "track": "spark",
   "type": "proposal"
  },
@@ -2443,7 +2443,7 @@
   "title": "Spark Program | FiberContinuity — Browser-Based Fiber Node Backup and Recovery",
   "url": "https://talk.nervos.org/t/spark-program-fibercontinuity-browser-based-fiber-node-backup-and-recovery/11396",
   "date": "2026-11-30",
-  "posts": 1,
+  "posts": 2,
   "track": "spark",
   "type": "proposal"
  },
@@ -2470,6 +2470,24 @@
   "title": "Spark Program | CKB Lending Validation Kit: A Reusable Test Harness for Cell-Based Lending Markets",
   "url": "https://talk.nervos.org/t/spark-program-ckb-lending-validation-kit-a-reusable-test-harness-for-cell-based-lending-markets/11411",
   "date": "2026-12-02",
+  "posts": 1,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
+  "id": 11421,
+  "title": "Spark Program | PayMOD: Top-Down Action-Adventure Extraction Game on CKB",
+  "url": "https://talk.nervos.org/t/spark-program-paymod-top-down-action-adventure-extraction-game-on-ckb/11421",
+  "date": "2026-12-04",
+  "posts": 1,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
+  "id": 11426,
+  "title": "Spark Program | validating-fiber-signer — An External Policy Signer for Fiber Channels",
+  "url": "https://talk.nervos.org/t/spark-program-validating-fiber-signer-an-external-policy-signer-for-fiber-channels/11426",
+  "date": "2026-12-04",
   "posts": 1,
   "track": "spark",
   "type": "proposal"
