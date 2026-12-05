@@ -1687,7 +1687,7 @@
   "title": "[DIS] Pocket Node for iOS: a self-custody CKB light client for Apple and Identity/Signer for CCC web apps",
   "url": "https://talk.nervos.org/t/dis-pocket-node-for-ios-a-self-custody-ckb-light-client-for-apple-and-identity-signer-for-ccc-web-apps/10583",
   "date": "2026-08-06",
-  "posts": 27,
+  "posts": 28,
   "track": "dao",
   "type": "proposal"
  },
@@ -1912,7 +1912,7 @@
   "title": "Spark Program Proposal: Corven cloud-native IDE",
   "url": "https://talk.nervos.org/t/spark-program-proposal-corven-cloud-native-ide/10807",
   "date": "2026-10-06",
-  "posts": 34,
+  "posts": 35,
   "track": "spark",
   "type": "proposal"
  },
@@ -1930,7 +1930,7 @@
   "title": "[DIS] CrowdCell: From Testnet Demo to a Crowdfunding Product on CKB | CrowdCell：把 CKB 测试网上的免信任众筹做成产品",
   "url": "https://talk.nervos.org/t/dis-crowdcell-from-testnet-demo-to-a-crowdfunding-product-on-ckb-crowdcell-ckb/10937",
   "date": "2026-10-12",
-  "posts": 22,
+  "posts": 23,
   "track": "dao",
   "type": "proposal"
  },
@@ -1948,7 +1948,7 @@
   "title": "[Spark Program] SeedsSpark Program | Seedsong: On-Chain Generative Music with Spore DOB and light-client-wasmong 种子唱片：基于 Spore DOB 与 light-client-wasm 的链上生成音乐",
   "url": "https://talk.nervos.org/t/spark-program-seedsspark-program-seedsong-on-chain-generative-music-with-spore-dob-and-light-client-wasmong-spore-dob-light-client-wasm/10997",
   "date": "2026-10-15",
-  "posts": 13,
+  "posts": 14,
   "track": "spark",
   "type": "proposal"
  },
@@ -2407,7 +2407,7 @@
   "title": "Spark Program | Sigsheet: a unified standard for signing CKB multisig transactions",
   "url": "https://talk.nervos.org/t/spark-program-sigsheet-a-unified-standard-for-signing-ckb-multisig-transactions/11369",
   "date": "2026-11-25",
-  "posts": 2,
+  "posts": 3,
   "track": "spark",
   "type": "proposal"
  },
@@ -2434,7 +2434,7 @@
   "title": "Spark Program | CKB 资助追踪器：给 Spark 和社区基金 DAO 建一本公开账 (CKB Funding Tracker)",
   "url": "https://talk.nervos.org/t/spark-program-ckb-spark-dao-ckb-funding-tracker/11381",
   "date": "2026-11-28",
-  "posts": 4,
+  "posts": 5,
   "track": "spark",
   "type": "proposal"
  },
@@ -2488,6 +2488,15 @@
   "title": "Spark Program | validating-fiber-signer — An External Policy Signer for Fiber Channels",
   "url": "https://talk.nervos.org/t/spark-program-validating-fiber-signer-an-external-policy-signer-for-fiber-channels/11426",
   "date": "2026-12-04",
+  "posts": 1,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
+  "id": 11430,
+  "title": "Spark Program | FiberStream Pay — Drop-In HTTP 402 Fiber Micropayment SDK, Merchant Checkout & Developer Pitfalls Guide",
+  "url": "https://talk.nervos.org/t/spark-program-fiberstream-pay-drop-in-http-402-fiber-micropayment-sdk-merchant-checkout-developer-pitfalls-guide/11430",
+  "date": "2026-12-05",
   "posts": 1,
   "track": "spark",
   "type": "proposal"
