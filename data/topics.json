@@ -1345,7 +1345,7 @@
   "title": "[DIS] Rypto — CKB Content & Advocacy Campaign",
   "url": "https://talk.nervos.org/t/dis-rypto-ckb-content-advocacy-campaign/10364",
   "date": "2026-06-10",
-  "posts": 11,
+  "posts": 12,
   "track": "dao",
   "type": "proposal"
  },
@@ -1867,7 +1867,7 @@
   "title": "[DIS] Kaze X CKB Unitour Continuation Proposal",
   "url": "https://talk.nervos.org/t/dis-kaze-x-ckb-unitour-continuation-proposal/10736",
   "date": "2026-09-22",
-  "posts": 30,
+  "posts": 33,
   "track": "dao",
   "type": "proposal"
  },
@@ -2074,7 +2074,7 @@
   "title": "[DIS] Cellula on Fiber: a wallet, a checkout and an AI agent on a public mainnet LSP",
   "url": "https://talk.nervos.org/t/dis-cellula-on-fiber-a-wallet-a-checkout-and-an-ai-agent-on-a-public-mainnet-lsp/11089",
   "date": "2026-11-02",
-  "posts": 28,
+  "posts": 29,
   "track": "dao",
   "type": "proposal"
  },
@@ -2434,7 +2434,7 @@
   "title": "Spark Program | CKB 资助追踪器：给 Spark 和社区基金 DAO 建一本公开账 (CKB Funding Tracker)",
   "url": "https://talk.nervos.org/t/spark-program-ckb-spark-dao-ckb-funding-tracker/11381",
   "date": "2026-11-28",
-  "posts": 5,
+  "posts": 6,
   "track": "spark",
   "type": "proposal"
  },
@@ -2497,6 +2497,15 @@
   "title": "Spark Program | FiberStream Pay — Drop-In HTTP 402 Fiber Micropayment SDK, Merchant Checkout & Developer Pitfalls Guide",
   "url": "https://talk.nervos.org/t/spark-program-fiberstream-pay-drop-in-http-402-fiber-micropayment-sdk-merchant-checkout-developer-pitfalls-guide/11430",
   "date": "2026-12-05",
+  "posts": 1,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
+  "id": 11437,
+  "title": "Spark Program | ed25519-ccc: Native CKB Accounts for Solana, Stellar and Sui Wallets",
+  "url": "https://talk.nervos.org/t/spark-program-ed25519-ccc-native-ckb-accounts-for-solana-stellar-and-sui-wallets/11437",
+  "date": "2026-12-06",
   "posts": 1,
   "track": "spark",
   "type": "proposal"
