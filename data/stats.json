@@ -1,6 +1,6 @@
 {
- "total": 281,
- "spark_proposals": 107,
+ "total": 282,
+ "spark_proposals": 108,
  "spark_funded": 12,
  "spark_reports": 7,
  "spark_terminated": 1,
@@ -8,5 +8,5 @@
  "dao_governance": 34,
  "dao_discussions": 23,
  "first_topic_date": "2023-01-10",
- "last_topic_date": "2026-12-07"
+ "last_topic_date": "2026-12-08"
 }

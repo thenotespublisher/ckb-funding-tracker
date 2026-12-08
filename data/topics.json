@@ -1732,7 +1732,7 @@
   "title": "Tranfr — Programmable Recovery for CKB",
   "url": "https://talk.nervos.org/t/tranfr-programmable-recovery-for-ckb/10644",
   "date": "2026-08-18",
-  "posts": 45,
+  "posts": 46,
   "track": "spark",
   "type": "proposal"
  },
@@ -1867,7 +1867,7 @@
   "title": "[DIS] Kaze X CKB Unitour Continuation Proposal",
   "url": "https://talk.nervos.org/t/dis-kaze-x-ckb-unitour-continuation-proposal/10736",
   "date": "2026-09-22",
-  "posts": 33,
+  "posts": 35,
   "track": "dao",
   "type": "proposal"
  },
@@ -1912,7 +1912,7 @@
   "title": "Spark Program Proposal: Corven cloud-native IDE",
   "url": "https://talk.nervos.org/t/spark-program-proposal-corven-cloud-native-ide/10807",
   "date": "2026-10-06",
-  "posts": 37,
+  "posts": 39,
   "track": "spark",
   "type": "proposal"
  },
@@ -1930,7 +1930,7 @@
   "title": "[DIS] CrowdCell: From Testnet Demo to a Crowdfunding Product on CKB | CrowdCell：把 CKB 测试网上的免信任众筹做成产品",
   "url": "https://talk.nervos.org/t/dis-crowdcell-from-testnet-demo-to-a-crowdfunding-product-on-ckb-crowdcell-ckb/10937",
   "date": "2026-10-12",
-  "posts": 23,
+  "posts": 24,
   "track": "dao",
   "type": "proposal"
  },
@@ -2317,7 +2317,7 @@
   "title": "Spark Program | CKB script regression fixtures: reproducible tests for review findings",
   "url": "https://talk.nervos.org/t/spark-program-ckb-script-regression-fixtures-reproducible-tests-for-review-findings/11264",
   "date": "2026-11-19",
-  "posts": 1,
+  "posts": 2,
   "track": "spark",
   "type": "proposal"
  },
@@ -2371,7 +2371,7 @@
   "title": "Spark Program 申请 | CellCat（暖暖猫舍）：能熔回 CKB 的链上基因猫",
   "url": "https://talk.nervos.org/t/spark-program-cellcat-ckb/11308",
   "date": "2026-11-23",
-  "posts": 12,
+  "posts": 15,
   "track": "spark",
   "type": "proposal"
  },
@@ -2526,6 +2526,15 @@
   "date": "2026-12-07",
   "posts": 2,
   "track": "dao",
+  "type": "proposal"
+ },
+ {
+  "id": 11453,
+  "title": "Spark Program | CKB Quantum Exposure Index: how much CKB sits behind public keys that are already on-chain",
+  "url": "https://talk.nervos.org/t/spark-program-ckb-quantum-exposure-index-how-much-ckb-sits-behind-public-keys-that-are-already-on-chain/11453",
+  "date": "2026-12-08",
+  "posts": 1,
+  "track": "spark",
   "type": "proposal"
  }
 ]
