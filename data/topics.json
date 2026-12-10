@@ -2371,7 +2371,7 @@
   "title": "Spark Program 申请 | CellCat（暖暖猫舍）：能熔回 CKB 的链上基因猫",
   "url": "https://talk.nervos.org/t/spark-program-cellcat-ckb/11308",
   "date": "2026-11-23",
-  "posts": 15,
+  "posts": 18,
   "track": "spark",
   "type": "proposal"
  },
@@ -2524,7 +2524,7 @@
   "title": "[DIS] QuotaCell: Shared Spending Accounts for Teams and Applications on CKB",
   "url": "https://talk.nervos.org/t/dis-quotacell-shared-spending-accounts-for-teams-and-applications-on-ckb/11447",
   "date": "2026-12-07",
-  "posts": 2,
+  "posts": 4,
   "track": "dao",
   "type": "proposal"
  },
@@ -2535,6 +2535,15 @@
   "date": "2026-12-08",
   "posts": 1,
   "track": "spark",
+  "type": "proposal"
+ },
+ {
+  "id": 11454,
+  "title": "[DIS] CKAutomata: Automated Nervos DAO Compensation Harvesting",
+  "url": "https://talk.nervos.org/t/dis-ckautomata-automated-nervos-dao-compensation-harvesting/11454",
+  "date": "2026-12-10",
+  "posts": 5,
+  "track": "dao",
   "type": "proposal"
  }
 ]
