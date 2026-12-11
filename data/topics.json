@@ -1867,7 +1867,7 @@
   "title": "[DIS] Kaze X CKB Unitour Continuation Proposal",
   "url": "https://talk.nervos.org/t/dis-kaze-x-ckb-unitour-continuation-proposal/10736",
   "date": "2026-09-22",
-  "posts": 36,
+  "posts": 37,
   "track": "dao",
   "type": "proposal"
  },
@@ -1876,7 +1876,7 @@
   "title": "[DIS] RIVET: Decentralized GitHub Backup, Timestamping and Restore on CKB",
   "url": "https://talk.nervos.org/t/dis-rivet-decentralized-github-backup-timestamping-and-restore-on-ckb/10739",
   "date": "2026-09-22",
-  "posts": 17,
+  "posts": 18,
   "track": "dao",
   "type": "proposal"
  },
@@ -1930,7 +1930,7 @@
   "title": "[DIS] CrowdCell: From Testnet Demo to a Crowdfunding Product on CKB | CrowdCell：把 CKB 测试网上的免信任众筹做成产品",
   "url": "https://talk.nervos.org/t/dis-crowdcell-from-testnet-demo-to-a-crowdfunding-product-on-ckb-crowdcell-ckb/10937",
   "date": "2026-10-12",
-  "posts": 24,
+  "posts": 25,
   "track": "dao",
   "type": "proposal"
  },
@@ -1948,7 +1948,7 @@
   "title": "[Spark Program] SeedsSpark Program | Seedsong: On-Chain Generative Music with Spore DOB and light-client-wasmong 种子唱片：基于 Spore DOB 与 light-client-wasm 的链上生成音乐",
   "url": "https://talk.nervos.org/t/spark-program-seedsspark-program-seedsong-on-chain-generative-music-with-spore-dob-and-light-client-wasmong-spore-dob-light-client-wasm/10997",
   "date": "2026-10-15",
-  "posts": 15,
+  "posts": 16,
   "track": "spark",
   "type": "proposal"
  },
@@ -2020,7 +2020,7 @@
   "title": "Spark Program | MeterNet: Pay-per-MB Wi-Fi Hotspots Metered by Fiber Payments",
   "url": "https://talk.nervos.org/t/spark-program-meternet-pay-per-mb-wi-fi-hotspots-metered-by-fiber-payments/11041",
   "date": "2026-10-24",
-  "posts": 17,
+  "posts": 18,
   "track": "spark",
   "type": "proposal"
  },
@@ -2155,7 +2155,7 @@
   "title": "Spark Program | TalkDID — Bind did:ckb to Nervos Talk",
   "url": "https://talk.nervos.org/t/spark-program-talkdid-bind-did-ckb-to-nervos-talk/11206",
   "date": "2026-11-12",
-  "posts": 8,
+  "posts": 9,
   "track": "spark",
   "type": "proposal"
  },
@@ -2191,7 +2191,7 @@
   "title": "Spark Program | ShareCut: referral payouts for small shops over Fiber (testnet)",
   "url": "https://talk.nervos.org/t/spark-program-sharecut-referral-payouts-for-small-shops-over-fiber-testnet/11218",
   "date": "2026-11-15",
-  "posts": 9,
+  "posts": 10,
   "track": "spark",
   "type": "proposal"
  },
@@ -2281,7 +2281,7 @@
   "title": "[DIS] KeyMe — CKB's PSBT: Open Air-Gapped Signing and the First DIY Hardware",
   "url": "https://talk.nervos.org/t/dis-keyme-ckbs-psbt-open-air-gapped-signing-and-the-first-diy-hardware/11258",
   "date": "2026-11-18",
-  "posts": 22,
+  "posts": 24,
   "track": "dao",
   "type": "proposal"
  },
@@ -2443,7 +2443,7 @@
   "title": "Spark Program | FiberContinuity — Browser-Based Fiber Node Backup and Recovery",
   "url": "https://talk.nervos.org/t/spark-program-fibercontinuity-browser-based-fiber-node-backup-and-recovery/11396",
   "date": "2026-11-30",
-  "posts": 3,
+  "posts": 4,
   "track": "spark",
   "type": "proposal"
  },
