@@ -1723,7 +1723,7 @@
   "title": "[DIS] Vellum: Reputation Extension on did:ckb",
   "url": "https://talk.nervos.org/t/dis-vellum-reputation-extension-on-did-ckb/10613",
   "date": "2026-08-13",
-  "posts": 28,
+  "posts": 29,
   "track": "dao",
   "type": "proposal"
  },
@@ -2452,7 +2452,7 @@
   "title": "Title: Spark Program | PagePay: pay only for the pages that actually print, settled per page over Fiber",
   "url": "https://talk.nervos.org/t/title-spark-program-pagepay-pay-only-for-the-pages-that-actually-print-settled-per-page-over-fiber/11403",
   "date": "2026-12-02",
-  "posts": 1,
+  "posts": 2,
   "track": "spark",
   "type": "proposal"
  },
@@ -2461,7 +2461,7 @@
   "title": "Spark Program | CellSweep",
   "url": "https://talk.nervos.org/t/spark-program-cellsweep/11410",
   "date": "2026-12-02",
-  "posts": 1,
+  "posts": 2,
   "track": "spark",
   "type": "proposal"
  },
