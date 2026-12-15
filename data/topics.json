@@ -1075,7 +1075,7 @@
   "title": "[DIS] Decentralized privacy order-book appchain based on CKB L1 - 2026.phase-1",
   "url": "https://talk.nervos.org/t/dis-decentralized-privacy-order-book-appchain-based-on-ckb-l1-2026-phase-1/10015",
   "date": "2026-02-28",
-  "posts": 56,
+  "posts": 57,
   "track": "dao",
   "type": "proposal"
  },
@@ -1867,7 +1867,7 @@
   "title": "[DIS] Kaze X CKB Unitour Continuation Proposal",
   "url": "https://talk.nervos.org/t/dis-kaze-x-ckb-unitour-continuation-proposal/10736",
   "date": "2026-09-22",
-  "posts": 39,
+  "posts": 41,
   "track": "dao",
   "type": "proposal"
  },
@@ -1912,7 +1912,7 @@
   "title": "Spark Program Proposal: Corven cloud-native IDE",
   "url": "https://talk.nervos.org/t/spark-program-proposal-corven-cloud-native-ide/10807",
   "date": "2026-10-06",
-  "posts": 39,
+  "posts": 41,
   "track": "spark",
   "type": "proposal"
  },
@@ -2020,7 +2020,7 @@
   "title": "Spark Program | MeterNet: Pay-per-MB Wi-Fi Hotspots Metered by Fiber Payments",
   "url": "https://talk.nervos.org/t/spark-program-meternet-pay-per-mb-wi-fi-hotspots-metered-by-fiber-payments/11041",
   "date": "2026-10-24",
-  "posts": 18,
+  "posts": 19,
   "track": "spark",
   "type": "proposal"
  },
@@ -2449,10 +2449,10 @@
  },
  {
   "id": 11403,
-  "title": "Title: Spark Program | PagePay: pay only for the pages that actually print, settled per page over Fiber",
-  "url": "https://talk.nervos.org/t/title-spark-program-pagepay-pay-only-for-the-pages-that-actually-print-settled-per-page-over-fiber/11403",
+  "title": "Spark Program | PagePay: pay only for the pages that actually print, settled per page over Fiber",
+  "url": "https://talk.nervos.org/t/spark-program-pagepay-pay-only-for-the-pages-that-actually-print-settled-per-page-over-fiber/11403",
   "date": "2026-12-02",
-  "posts": 2,
+  "posts": 3,
   "track": "spark",
   "type": "proposal"
  },
@@ -2470,7 +2470,7 @@
   "title": "Spark Program | CKB Lending Validation Kit: A Reusable Test Harness for Cell-Based Lending Markets",
   "url": "https://talk.nervos.org/t/spark-program-ckb-lending-validation-kit-a-reusable-test-harness-for-cell-based-lending-markets/11411",
   "date": "2026-12-02",
-  "posts": 1,
+  "posts": 2,
   "track": "spark",
   "type": "proposal"
  },
@@ -2524,7 +2524,7 @@
   "title": "[DIS] QuotaCell: Shared Spending Accounts for Teams and Applications on CKB",
   "url": "https://talk.nervos.org/t/dis-quotacell-shared-spending-accounts-for-teams-and-applications-on-ckb/11447",
   "date": "2026-12-07",
-  "posts": 8,
+  "posts": 9,
   "track": "dao",
   "type": "proposal"
  },
