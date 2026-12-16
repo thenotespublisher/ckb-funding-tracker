@@ -1912,7 +1912,7 @@
   "title": "Spark Program Proposal: Corven cloud-native IDE",
   "url": "https://talk.nervos.org/t/spark-program-proposal-corven-cloud-native-ide/10807",
   "date": "2026-10-06",
-  "posts": 41,
+  "posts": 42,
   "track": "spark",
   "type": "proposal"
  },
@@ -2029,7 +2029,7 @@
   "title": "[DIS] FiberNuts: Reliable Cashu-over-Fiber Payments with Hosted-LSP Onboarding",
   "url": "https://talk.nervos.org/t/dis-fibernuts-reliable-cashu-over-fiber-payments-with-hosted-lsp-onboarding/11051",
   "date": "2026-10-26",
-  "posts": 14,
+  "posts": 15,
   "track": "dao",
   "type": "proposal"
  },
@@ -2074,7 +2074,7 @@
   "title": "[DIS] Cellula on Fiber: a wallet, a checkout and an AI agent on a public mainnet LSP",
   "url": "https://talk.nervos.org/t/dis-cellula-on-fiber-a-wallet-a-checkout-and-an-ai-agent-on-a-public-mainnet-lsp/11089",
   "date": "2026-11-02",
-  "posts": 31,
+  "posts": 33,
   "track": "dao",
   "type": "proposal"
  },
@@ -2281,7 +2281,7 @@
   "title": "[DIS] KeyMe — CKB's PSBT: Open Air-Gapped Signing and the First DIY Hardware",
   "url": "https://talk.nervos.org/t/dis-keyme-ckbs-psbt-open-air-gapped-signing-and-the-first-diy-hardware/11258",
   "date": "2026-11-18",
-  "posts": 24,
+  "posts": 26,
   "track": "dao",
   "type": "proposal"
  },
@@ -2560,7 +2560,7 @@
   "title": "DAO资助是否需暂停复盘下？",
   "url": "https://talk.nervos.org/t/dao/11476",
   "date": "2026-12-15",
-  "posts": 8,
+  "posts": 14,
   "track": "dao",
   "type": "proposal"
  }
