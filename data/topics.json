@@ -1750,7 +1750,7 @@
   "title": "Spark Program | NNCBN - Nervos Network Community Boot Nodes",
   "url": "https://talk.nervos.org/t/spark-program-nncbn-nervos-network-community-boot-nodes/10653",
   "date": "2026-08-23",
-  "posts": 30,
+  "posts": 31,
   "track": "spark",
   "type": "proposal"
  },
@@ -1867,7 +1867,7 @@
   "title": "[DIS] Kaze X CKB Unitour Continuation Proposal",
   "url": "https://talk.nervos.org/t/dis-kaze-x-ckb-unitour-continuation-proposal/10736",
   "date": "2026-09-22",
-  "posts": 41,
+  "posts": 45,
   "track": "dao",
   "type": "proposal"
  },
@@ -2317,7 +2317,7 @@
   "title": "Spark Program | CKB script regression fixtures: reproducible tests for review findings",
   "url": "https://talk.nervos.org/t/spark-program-ckb-script-regression-fixtures-reproducible-tests-for-review-findings/11264",
   "date": "2026-11-19",
-  "posts": 2,
+  "posts": 3,
   "track": "spark",
   "type": "proposal"
  },
@@ -2371,7 +2371,7 @@
   "title": "Spark Program 申请 | CellCat（暖暖猫舍）：能熔回 CKB 的链上基因猫",
   "url": "https://talk.nervos.org/t/spark-program-cellcat-ckb/11308",
   "date": "2026-11-23",
-  "posts": 18,
+  "posts": 19,
   "track": "spark",
   "type": "proposal"
  },
@@ -2488,7 +2488,7 @@
   "title": "Spark Program | validating-fiber-signer — An External Policy Signer for Fiber Channels",
   "url": "https://talk.nervos.org/t/spark-program-validating-fiber-signer-an-external-policy-signer-for-fiber-channels/11426",
   "date": "2026-12-04",
-  "posts": 1,
+  "posts": 2,
   "track": "spark",
   "type": "proposal"
  },
@@ -2497,7 +2497,7 @@
   "title": "Spark Program | FiberStream Pay — Drop-In HTTP 402 Fiber Micropayment SDK, Merchant Checkout & Developer Pitfalls Guide",
   "url": "https://talk.nervos.org/t/spark-program-fiberstream-pay-drop-in-http-402-fiber-micropayment-sdk-merchant-checkout-developer-pitfalls-guide/11430",
   "date": "2026-12-05",
-  "posts": 1,
+  "posts": 2,
   "track": "spark",
   "type": "proposal"
  },
@@ -2506,7 +2506,7 @@
   "title": "Spark Program | ed25519-ccc: Native CKB Accounts for Solana, Stellar and Sui Wallets",
   "url": "https://talk.nervos.org/t/spark-program-ed25519-ccc-native-ckb-accounts-for-solana-stellar-and-sui-wallets/11437",
   "date": "2026-12-06",
-  "posts": 1,
+  "posts": 2,
   "track": "spark",
   "type": "proposal"
  },
@@ -2524,7 +2524,7 @@
   "title": "[DIS] QuotaCell: Shared Spending Accounts for Teams and Applications on CKB",
   "url": "https://talk.nervos.org/t/dis-quotacell-shared-spending-accounts-for-teams-and-applications-on-ckb/11447",
   "date": "2026-12-07",
-  "posts": 9,
+  "posts": 13,
   "track": "dao",
   "type": "proposal"
  },
@@ -2543,6 +2543,24 @@
   "url": "https://talk.nervos.org/t/dis-ckautomata-automated-nervos-dao-compensation-harvesting/11454",
   "date": "2026-12-10",
   "posts": 5,
+  "track": "dao",
+  "type": "proposal"
+ },
+ {
+  "id": 11474,
+  "title": "Spark Program | FiberTap: Consumption-Side Pay-Per-Call Micro-Utility Studio & Autonomous Agent Endpoint Metered by Fiber L402",
+  "url": "https://talk.nervos.org/t/spark-program-fibertap-consumption-side-pay-per-call-micro-utility-studio-autonomous-agent-endpoint-metered-by-fiber-l402/11474",
+  "date": "2026-12-15",
+  "posts": 1,
+  "track": "spark",
+  "type": "proposal"
+ },
+ {
+  "id": 11476,
+  "title": "DAO资助是否需暂停复盘下？",
+  "url": "https://talk.nervos.org/t/dao/11476",
+  "date": "2026-12-15",
+  "posts": 8,
   "track": "dao",
   "type": "proposal"
  }
