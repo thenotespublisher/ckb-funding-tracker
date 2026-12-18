@@ -1480,7 +1480,7 @@
   "title": "Spark Program | zk-Lock for CKB",
   "url": "https://talk.nervos.org/t/spark-program-zk-lock-for-ckb/10448",
   "date": "2026-07-01",
-  "posts": 29,
+  "posts": 30,
   "track": "spark",
   "type": "proposal"
  },
@@ -1912,7 +1912,7 @@
   "title": "Spark Program Proposal: Corven cloud-native IDE",
   "url": "https://talk.nervos.org/t/spark-program-proposal-corven-cloud-native-ide/10807",
   "date": "2026-10-06",
-  "posts": 42,
+  "posts": 44,
   "track": "spark",
   "type": "proposal"
  },
@@ -1948,7 +1948,7 @@
   "title": "[Spark Program] SeedsSpark Program | Seedsong: On-Chain Generative Music with Spore DOB and light-client-wasmong 种子唱片：基于 Spore DOB 与 light-client-wasm 的链上生成音乐",
   "url": "https://talk.nervos.org/t/spark-program-seedsspark-program-seedsong-on-chain-generative-music-with-spore-dob-and-light-client-wasmong-spore-dob-light-client-wasm/10997",
   "date": "2026-10-15",
-  "posts": 17,
+  "posts": 19,
   "track": "spark",
   "type": "proposal"
  },
@@ -2020,7 +2020,7 @@
   "title": "Spark Program | MeterNet: Pay-per-MB Wi-Fi Hotspots Metered by Fiber Payments",
   "url": "https://talk.nervos.org/t/spark-program-meternet-pay-per-mb-wi-fi-hotspots-metered-by-fiber-payments/11041",
   "date": "2026-10-24",
-  "posts": 19,
+  "posts": 21,
   "track": "spark",
   "type": "proposal"
  },
@@ -2191,7 +2191,7 @@
   "title": "Spark Program | ShareCut: referral payouts for small shops over Fiber (testnet)",
   "url": "https://talk.nervos.org/t/spark-program-sharecut-referral-payouts-for-small-shops-over-fiber-testnet/11218",
   "date": "2026-11-15",
-  "posts": 10,
+  "posts": 12,
   "track": "spark",
   "type": "proposal"
  },
@@ -2407,7 +2407,7 @@
   "title": "Spark Program | Sigsheet: a unified standard for signing CKB multisig transactions",
   "url": "https://talk.nervos.org/t/spark-program-sigsheet-a-unified-standard-for-signing-ckb-multisig-transactions/11369",
   "date": "2026-11-25",
-  "posts": 4,
+  "posts": 5,
   "track": "spark",
   "type": "proposal"
  },
@@ -2443,7 +2443,7 @@
   "title": "Spark Program | FiberContinuity — Real-Time Multi-Device Fiber Wallet Continuity, Backup and Recovery",
   "url": "https://talk.nervos.org/t/spark-program-fibercontinuity-real-time-multi-device-fiber-wallet-continuity-backup-and-recovery/11396",
   "date": "2026-11-30",
-  "posts": 5,
+  "posts": 7,
   "track": "spark",
   "type": "proposal"
  },
@@ -2479,7 +2479,7 @@
   "title": "Spark Program | PayMOD: Top-Down Action-Adventure Extraction Game on CKB",
   "url": "https://talk.nervos.org/t/spark-program-paymod-top-down-action-adventure-extraction-game-on-ckb/11421",
   "date": "2026-12-04",
-  "posts": 2,
+  "posts": 3,
   "track": "spark",
   "type": "proposal"
  },
@@ -2515,7 +2515,7 @@
   "title": "Spark Program | ckb-cycle-tools: cycle reports on pull requests, first run outside my own repositories",
   "url": "https://talk.nervos.org/t/spark-program-ckb-cycle-tools-cycle-reports-on-pull-requests-first-run-outside-my-own-repositories/11446",
   "date": "2026-12-07",
-  "posts": 2,
+  "posts": 4,
   "track": "spark",
   "type": "proposal"
  },
@@ -2533,7 +2533,7 @@
   "title": "Spark Program | CKB Quantum Exposure Index: how much CKB sits behind public keys that are already on-chain",
   "url": "https://talk.nervos.org/t/spark-program-ckb-quantum-exposure-index-how-much-ckb-sits-behind-public-keys-that-are-already-on-chain/11453",
   "date": "2026-12-08",
-  "posts": 2,
+  "posts": 3,
   "track": "spark",
   "type": "proposal"
  },
@@ -2542,7 +2542,7 @@
   "title": "[DIS] CKAutomata: Automated Nervos DAO Compensation Harvesting",
   "url": "https://talk.nervos.org/t/dis-ckautomata-automated-nervos-dao-compensation-harvesting/11454",
   "date": "2026-12-10",
-  "posts": 5,
+  "posts": 6,
   "track": "dao",
   "type": "proposal"
  },
@@ -2560,7 +2560,7 @@
   "title": "DAO资助是否需暂停复盘下？",
   "url": "https://talk.nervos.org/t/dao/11476",
   "date": "2026-12-15",
-  "posts": 17,
+  "posts": 20,
   "track": "dao",
   "type": "proposal"
  }
