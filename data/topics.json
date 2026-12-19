@@ -670,7 +670,7 @@
   "title": "Spark Program: Mini-Grant Initiative",
   "url": "https://talk.nervos.org/t/spark-program-mini-grant-initiative/8752",
   "date": "2025-04-28",
-  "posts": 9,
+  "posts": 10,
   "track": "spark",
   "type": "program"
  },
@@ -1732,7 +1732,7 @@
   "title": "Tranfr — Programmable Recovery for CKB",
   "url": "https://talk.nervos.org/t/tranfr-programmable-recovery-for-ckb/10644",
   "date": "2026-08-18",
-  "posts": 47,
+  "posts": 48,
   "track": "spark",
   "type": "proposal"
  },
@@ -1930,7 +1930,7 @@
   "title": "[DIS] CrowdCell: From Testnet Demo to a Crowdfunding Product on CKB | CrowdCell：把 CKB 测试网上的免信任众筹做成产品",
   "url": "https://talk.nervos.org/t/dis-crowdcell-from-testnet-demo-to-a-crowdfunding-product-on-ckb-crowdcell-ckb/10937",
   "date": "2026-10-12",
-  "posts": 25,
+  "posts": 26,
   "track": "dao",
   "type": "proposal"
  },
@@ -2020,7 +2020,7 @@
   "title": "Spark Program | MeterNet: Pay-per-MB Wi-Fi Hotspots Metered by Fiber Payments",
   "url": "https://talk.nervos.org/t/spark-program-meternet-pay-per-mb-wi-fi-hotspots-metered-by-fiber-payments/11041",
   "date": "2026-10-24",
-  "posts": 21,
+  "posts": 22,
   "track": "spark",
   "type": "proposal"
  },
@@ -2074,7 +2074,7 @@
   "title": "[DIS] Cellula on Fiber: a wallet, a checkout and an AI agent on a public mainnet LSP",
   "url": "https://talk.nervos.org/t/dis-cellula-on-fiber-a-wallet-a-checkout-and-an-ai-agent-on-a-public-mainnet-lsp/11089",
   "date": "2026-11-02",
-  "posts": 33,
+  "posts": 35,
   "track": "dao",
   "type": "proposal"
  },
@@ -2191,7 +2191,7 @@
   "title": "Spark Program | ShareCut: referral payouts for small shops over Fiber (testnet)",
   "url": "https://talk.nervos.org/t/spark-program-sharecut-referral-payouts-for-small-shops-over-fiber-testnet/11218",
   "date": "2026-11-15",
-  "posts": 12,
+  "posts": 14,
   "track": "spark",
   "type": "proposal"
  },
@@ -2281,7 +2281,7 @@
   "title": "[DIS] KeyMe — CKB's PSBT: Open Air-Gapped Signing and the First DIY Hardware",
   "url": "https://talk.nervos.org/t/dis-keyme-ckbs-psbt-open-air-gapped-signing-and-the-first-diy-hardware/11258",
   "date": "2026-11-18",
-  "posts": 26,
+  "posts": 27,
   "track": "dao",
   "type": "proposal"
  },
@@ -2443,7 +2443,7 @@
   "title": "Spark Program | FiberContinuity — Real-Time Multi-Device Fiber Wallet Continuity, Backup and Recovery",
   "url": "https://talk.nervos.org/t/spark-program-fibercontinuity-real-time-multi-device-fiber-wallet-continuity-backup-and-recovery/11396",
   "date": "2026-11-30",
-  "posts": 7,
+  "posts": 10,
   "track": "spark",
   "type": "proposal"
  },
@@ -2479,7 +2479,7 @@
   "title": "Spark Program | PayMOD: Top-Down Action-Adventure Extraction Game on CKB",
   "url": "https://talk.nervos.org/t/spark-program-paymod-top-down-action-adventure-extraction-game-on-ckb/11421",
   "date": "2026-12-04",
-  "posts": 3,
+  "posts": 5,
   "track": "spark",
   "type": "proposal"
  },
@@ -2515,7 +2515,7 @@
   "title": "Spark Program | ckb-cycle-tools: cycle reports on pull requests, first run outside my own repositories",
   "url": "https://talk.nervos.org/t/spark-program-ckb-cycle-tools-cycle-reports-on-pull-requests-first-run-outside-my-own-repositories/11446",
   "date": "2026-12-07",
-  "posts": 4,
+  "posts": 5,
   "track": "spark",
   "type": "proposal"
  },
@@ -2560,7 +2560,7 @@
   "title": "DAO资助是否需暂停复盘下？",
   "url": "https://talk.nervos.org/t/dao/11476",
   "date": "2026-12-15",
-  "posts": 20,
+  "posts": 22,
   "track": "dao",
   "type": "proposal"
  }
