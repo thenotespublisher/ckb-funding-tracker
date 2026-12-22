@@ -1930,7 +1930,7 @@
   "title": "[DIS] CrowdCell: From Testnet Demo to a Crowdfunding Product on CKB | CrowdCell：把 CKB 测试网上的免信任众筹做成产品",
   "url": "https://talk.nervos.org/t/dis-crowdcell-from-testnet-demo-to-a-crowdfunding-product-on-ckb-crowdcell-ckb/10937",
   "date": "2026-10-12",
-  "posts": 26,
+  "posts": 28,
   "track": "dao",
   "type": "proposal"
  },
@@ -2020,7 +2020,7 @@
   "title": "Spark Program | MeterNet: Pay-per-MB Wi-Fi Hotspots Metered by Fiber Payments",
   "url": "https://talk.nervos.org/t/spark-program-meternet-pay-per-mb-wi-fi-hotspots-metered-by-fiber-payments/11041",
   "date": "2026-10-24",
-  "posts": 22,
+  "posts": 23,
   "track": "spark",
   "type": "proposal"
  },
@@ -2371,7 +2371,7 @@
   "title": "Spark Program 申请 | CellCat（暖暖猫舍）：能熔回 CKB 的链上基因猫",
   "url": "https://talk.nervos.org/t/spark-program-cellcat-ckb/11308",
   "date": "2026-11-23",
-  "posts": 19,
+  "posts": 21,
   "track": "spark",
   "type": "proposal"
  },
@@ -2566,7 +2566,7 @@
  },
  {
   "id": 11523,
-  "title": "[DIS] Rypto — CKB Content & Advocacy Campaign (Phase 2)",
+  "title": "[DIS] Rypto. CKB Content & Advocacy Campaign (Phase 2)",
   "url": "https://talk.nervos.org/t/dis-rypto-ckb-content-advocacy-campaign-phase-2/11523",
   "date": "2026-12-20",
   "posts": 1,
@@ -2579,15 +2579,6 @@
   "url": "https://talk.nervos.org/t/project-proposal-data-cell-open-and-verifiable-data-services-for-ckb-phase-1-monitoring-and-independently-verifying-large-ckb-movements-data-cell-ckb-ckb/11526",
   "date": "2026-12-21",
   "posts": 6,
-  "track": "spark",
-  "type": "proposal"
- },
- {
-  "id": 11528,
-  "title": "Proposal for decentralized marketing",
-  "url": "https://talk.nervos.org/t/proposal-for-decentralized-marketing/11528",
-  "date": "2026-12-21",
-  "posts": 1,
   "track": "spark",
   "type": "proposal"
  }
