@@ -958,7 +958,7 @@
   "title": "[DIS] CKB Integration for Rosen Bridge",
   "url": "https://talk.nervos.org/t/dis-ckb-integration-for-rosen-bridge/9756",
   "date": "2025-12-23",
-  "posts": 150,
+  "posts": 152,
   "track": "dao",
   "type": "proposal"
  },
@@ -1750,7 +1750,7 @@
   "title": "Spark Program | NNCBN - Nervos Network Community Boot Nodes",
   "url": "https://talk.nervos.org/t/spark-program-nncbn-nervos-network-community-boot-nodes/10653",
   "date": "2026-08-23",
-  "posts": 31,
+  "posts": 32,
   "track": "spark",
   "type": "proposal"
  },
@@ -1894,7 +1894,7 @@
   "title": "Spark Program | DAO Cycle Alerts: Telegram reminders before your Nervos DAO cycle ends",
   "url": "https://talk.nervos.org/t/spark-program-dao-cycle-alerts-telegram-reminders-before-your-nervos-dao-cycle-ends/10789",
   "date": "2026-09-27",
-  "posts": 5,
+  "posts": 6,
   "track": "spark",
   "type": "proposal"
  },
@@ -1912,7 +1912,7 @@
   "title": "Spark Program Proposal: Corven cloud-native IDE",
   "url": "https://talk.nervos.org/t/spark-program-proposal-corven-cloud-native-ide/10807",
   "date": "2026-10-06",
-  "posts": 45,
+  "posts": 46,
   "track": "spark",
   "type": "proposal"
  },
@@ -1948,7 +1948,7 @@
   "title": "[Spark Program] SeedsSpark Program | Seedsong: On-Chain Generative Music with Spore DOB and light-client-wasmong 种子唱片：基于 Spore DOB 与 light-client-wasm 的链上生成音乐",
   "url": "https://talk.nervos.org/t/spark-program-seedsspark-program-seedsong-on-chain-generative-music-with-spore-dob-and-light-client-wasmong-spore-dob-light-client-wasm/10997",
   "date": "2026-10-15",
-  "posts": 19,
+  "posts": 20,
   "track": "spark",
   "type": "proposal"
  },
@@ -2020,7 +2020,7 @@
   "title": "Spark Program | MeterNet: Pay-per-MB Wi-Fi Hotspots Metered by Fiber Payments",
   "url": "https://talk.nervos.org/t/spark-program-meternet-pay-per-mb-wi-fi-hotspots-metered-by-fiber-payments/11041",
   "date": "2026-10-24",
-  "posts": 23,
+  "posts": 25,
   "track": "spark",
   "type": "proposal"
  },
@@ -2371,7 +2371,7 @@
   "title": "Spark Program 申请 | CellCat（暖暖猫舍）：能熔回 CKB 的链上基因猫",
   "url": "https://talk.nervos.org/t/spark-program-cellcat-ckb/11308",
   "date": "2026-11-23",
-  "posts": 21,
+  "posts": 22,
   "track": "spark",
   "type": "proposal"
  },
@@ -2533,7 +2533,7 @@
   "title": "Spark Program | CKB Quantum Exposure Index: how much CKB sits behind public keys that are already on-chain",
   "url": "https://talk.nervos.org/t/spark-program-ckb-quantum-exposure-index-how-much-ckb-sits-behind-public-keys-that-are-already-on-chain/11453",
   "date": "2026-12-08",
-  "posts": 3,
+  "posts": 4,
   "track": "spark",
   "type": "proposal"
  },
@@ -2551,7 +2551,7 @@
   "title": "Spark Program | FiberTap: Consumption-Side Pay-Per-Call Micro-Utility Studio & Autonomous Agent Endpoint Metered by Fiber L402",
   "url": "https://talk.nervos.org/t/spark-program-fibertap-consumption-side-pay-per-call-micro-utility-studio-autonomous-agent-endpoint-metered-by-fiber-l402/11474",
   "date": "2026-12-15",
-  "posts": 1,
+  "posts": 2,
   "track": "spark",
   "type": "proposal"
  },
@@ -2569,7 +2569,7 @@
   "title": "[DIS] Rypto. CKB Content & Advocacy Campaign (Phase 2)",
   "url": "https://talk.nervos.org/t/dis-rypto-ckb-content-advocacy-campaign-phase-2/11523",
   "date": "2026-12-20",
-  "posts": 1,
+  "posts": 4,
   "track": "dao",
   "type": "proposal"
  },
@@ -2590,5 +2590,14 @@
   "posts": 1,
   "track": "spark",
   "type": "proposal"
+ },
+ {
+  "id": 11580,
+  "title": "DAO的赞同与不赞同",
+  "url": "https://talk.nervos.org/t/dao/11580",
+  "date": "2026-12-24",
+  "posts": 2,
+  "track": "dao",
+  "type": "discussion"
  }
 ]
