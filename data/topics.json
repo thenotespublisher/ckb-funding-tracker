@@ -1723,7 +1723,7 @@
   "title": "[DIS] Vellum: Reputation Extension on did:ckb",
   "url": "https://talk.nervos.org/t/dis-vellum-reputation-extension-on-did-ckb/10613",
   "date": "2026-08-13",
-  "posts": 29,
+  "posts": 30,
   "track": "dao",
   "type": "proposal"
  },
@@ -1912,7 +1912,7 @@
   "title": "Spark Program Proposal: Corven cloud-native IDE",
   "url": "https://talk.nervos.org/t/spark-program-proposal-corven-cloud-native-ide/10807",
   "date": "2026-10-06",
-  "posts": 46,
+  "posts": 48,
   "track": "spark",
   "type": "proposal"
  },
@@ -1948,7 +1948,7 @@
   "title": "[Spark Program] SeedsSpark Program | Seedsong: On-Chain Generative Music with Spore DOB and light-client-wasmong 种子唱片：基于 Spore DOB 与 light-client-wasm 的链上生成音乐",
   "url": "https://talk.nervos.org/t/spark-program-seedsspark-program-seedsong-on-chain-generative-music-with-spore-dob-and-light-client-wasmong-spore-dob-light-client-wasm/10997",
   "date": "2026-10-15",
-  "posts": 20,
+  "posts": 21,
   "track": "spark",
   "type": "proposal"
  },
@@ -2479,7 +2479,7 @@
   "title": "Spark Program | PayMOD: Top-Down Action-Adventure Extraction Game on CKB",
   "url": "https://talk.nervos.org/t/spark-program-paymod-top-down-action-adventure-extraction-game-on-ckb/11421",
   "date": "2026-12-04",
-  "posts": 5,
+  "posts": 6,
   "track": "spark",
   "type": "proposal"
  },
@@ -2533,7 +2533,7 @@
   "title": "Spark Program | CKB Quantum Exposure Index: how much CKB sits behind public keys that are already on-chain",
   "url": "https://talk.nervos.org/t/spark-program-ckb-quantum-exposure-index-how-much-ckb-sits-behind-public-keys-that-are-already-on-chain/11453",
   "date": "2026-12-08",
-  "posts": 4,
+  "posts": 5,
   "track": "spark",
   "type": "proposal"
  },
@@ -2542,7 +2542,7 @@
   "title": "[DIS] CKAutomata: Automated Nervos DAO Compensation Harvesting",
   "url": "https://talk.nervos.org/t/dis-ckautomata-automated-nervos-dao-compensation-harvesting/11454",
   "date": "2026-12-10",
-  "posts": 11,
+  "posts": 32,
   "track": "dao",
   "type": "proposal"
  },
@@ -2569,7 +2569,7 @@
   "title": "[DIS] Rypto. CKB Content & Advocacy Campaign (Phase 2)",
   "url": "https://talk.nervos.org/t/dis-rypto-ckb-content-advocacy-campaign-phase-2/11523",
   "date": "2026-12-20",
-  "posts": 4,
+  "posts": 6,
   "track": "dao",
   "type": "proposal"
  },
@@ -2578,7 +2578,7 @@
   "title": "[Project Proposal] Data.cell — Open and Verifiable Data Services for CKB | Phase 1 Monitoring and independently verifying large CKB movements | Data.cell — CKB 开放式可验证数据服务平台 | 第一期 · CKB 链上大额资产变动监控与独立验证系统",
   "url": "https://talk.nervos.org/t/project-proposal-data-cell-open-and-verifiable-data-services-for-ckb-phase-1-monitoring-and-independently-verifying-large-ckb-movements-data-cell-ckb-ckb/11526",
   "date": "2026-12-21",
-  "posts": 6,
+  "posts": 7,
   "track": "spark",
   "type": "proposal"
  },
@@ -2597,6 +2597,42 @@
   "url": "https://talk.nervos.org/t/dao/11580",
   "date": "2026-12-24",
   "posts": 2,
+  "track": "dao",
+  "type": "discussion"
+ },
+ {
+  "id": 11585,
+  "title": "[DIS] Tranfr: Programmable Asset Recovery & Inheritance for CKB – Mainnet Deployment",
+  "url": "https://talk.nervos.org/t/dis-tranfr-programmable-asset-recovery-inheritance-for-ckb-mainnet-deployment/11585",
+  "date": "2026-12-24",
+  "posts": 1,
+  "track": "dao",
+  "type": "proposal"
+ },
+ {
+  "id": 11588,
+  "title": "DAO提案申请暂停",
+  "url": "https://talk.nervos.org/t/dao/11588",
+  "date": "2026-12-25",
+  "posts": 2,
+  "track": "dao",
+  "type": "proposal"
+ },
+ {
+  "id": 11589,
+  "title": "[DIS]DAO提案暂停投票",
+  "url": "https://talk.nervos.org/t/dis-dao/11589",
+  "date": "2026-12-25",
+  "posts": 1,
+  "track": "dao",
+  "type": "governance"
+ },
+ {
+  "id": 11590,
+  "title": "DAO和spark",
+  "url": "https://talk.nervos.org/t/dao-spark/11590",
+  "date": "2026-12-25",
+  "posts": 4,
   "track": "dao",
   "type": "discussion"
  }
