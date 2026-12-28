@@ -1408,7 +1408,7 @@
   "title": "[DIS] FiberLatch Access - Open-Source Access Control for Fiber Payments",
   "url": "https://talk.nervos.org/t/dis-fiberlatch-access-open-source-access-control-for-fiber-payments/10414",
   "date": "2026-06-23",
-  "posts": 7,
+  "posts": 8,
   "track": "dao",
   "type": "proposal"
  },
@@ -2515,7 +2515,7 @@
   "title": "Spark Program | ckb-cycle-tools: cycle reports on pull requests, first run outside my own repositories",
   "url": "https://talk.nervos.org/t/spark-program-ckb-cycle-tools-cycle-reports-on-pull-requests-first-run-outside-my-own-repositories/11446",
   "date": "2026-12-07",
-  "posts": 5,
+  "posts": 6,
   "track": "spark",
   "type": "proposal"
  },
@@ -2533,7 +2533,7 @@
   "title": "Spark Program | CKB Quantum Exposure Index: how much CKB sits behind public keys that are already on-chain",
   "url": "https://talk.nervos.org/t/spark-program-ckb-quantum-exposure-index-how-much-ckb-sits-behind-public-keys-that-are-already-on-chain/11453",
   "date": "2026-12-08",
-  "posts": 5,
+  "posts": 8,
   "track": "spark",
   "type": "proposal"
  },
@@ -2542,7 +2542,7 @@
   "title": "[DIS] CKAutomata: Automated Nervos DAO Compensation Harvesting",
   "url": "https://talk.nervos.org/t/dis-ckautomata-automated-nervos-dao-compensation-harvesting/11454",
   "date": "2026-12-10",
-  "posts": 31,
+  "posts": 34,
   "track": "dao",
   "type": "proposal"
  },
