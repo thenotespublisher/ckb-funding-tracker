@@ -2281,7 +2281,7 @@
   "title": "[DIS] KeyMe — CKB's PSBT: Open Air-Gapped Signing and the First DIY Hardware",
   "url": "https://talk.nervos.org/t/dis-keyme-ckbs-psbt-open-air-gapped-signing-and-the-first-diy-hardware/11258",
   "date": "2026-11-18",
-  "posts": 33,
+  "posts": 34,
   "track": "dao",
   "type": "proposal"
  },
@@ -2479,7 +2479,7 @@
   "title": "Spark Program | PayMOD: Top-Down Action-Adventure Extraction Game on CKB",
   "url": "https://talk.nervos.org/t/spark-program-paymod-top-down-action-adventure-extraction-game-on-ckb/11421",
   "date": "2026-12-04",
-  "posts": 6,
+  "posts": 8,
   "track": "spark",
   "type": "proposal"
  },
